@@ -1,0 +1,1981 @@
+File,Status,Phoneme Count,Issue
+audio_00001.TextGrid,✅ OK,33,None
+audio_00002.TextGrid,✅ OK,114,None
+audio_00003.TextGrid,✅ OK,111,None
+audio_00004.TextGrid,✅ OK,87,None
+audio_00005.TextGrid,✅ OK,120,None
+audio_00006.TextGrid,✅ OK,78,None
+audio_00007.TextGrid,✅ OK,25,None
+audio_00008.TextGrid,✅ OK,38,None
+audio_00009.TextGrid,✅ OK,43,None
+audio_00010.TextGrid,⚠️ Short durations,81,3 phonemes < 10ms
+audio_00011.TextGrid,✅ OK,101,None
+audio_00012.TextGrid,⚠️ Short durations,94,1 phonemes < 10ms
+audio_00013.TextGrid,✅ OK,27,None
+audio_00014.TextGrid,⚠️ Short durations,105,2 phonemes < 10ms
+audio_00015.TextGrid,✅ OK,93,None
+audio_00016.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_00017.TextGrid,⚠️ Short durations,124,1 phonemes < 10ms
+audio_00018.TextGrid,✅ OK,21,None
+audio_00019.TextGrid,✅ OK,79,None
+audio_00020.TextGrid,✅ OK,78,None
+audio_00021.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_00022.TextGrid,✅ OK,141,None
+audio_00023.TextGrid,✅ OK,72,None
+audio_00024.TextGrid,✅ OK,76,None
+audio_00025.TextGrid,✅ OK,35,None
+audio_00026.TextGrid,✅ OK,52,None
+audio_00027.TextGrid,✅ OK,75,None
+audio_00028.TextGrid,✅ OK,94,None
+audio_00029.TextGrid,✅ OK,139,None
+audio_00030.TextGrid,✅ OK,89,None
+audio_00031.TextGrid,✅ OK,22,None
+audio_00032.TextGrid,✅ OK,53,None
+audio_00033.TextGrid,✅ OK,59,None
+audio_00034.TextGrid,✅ OK,54,None
+audio_00035.TextGrid,✅ OK,64,None
+audio_00036.TextGrid,✅ OK,80,None
+audio_00037.TextGrid,✅ OK,65,None
+audio_00038.TextGrid,✅ OK,81,None
+audio_00039.TextGrid,✅ OK,71,None
+audio_00040.TextGrid,✅ OK,44,None
+audio_00041.TextGrid,⚠️ Short durations,135,1 phonemes < 10ms
+audio_00042.TextGrid,⚠️ Short durations,99,2 phonemes < 10ms
+audio_00043.TextGrid,✅ OK,83,None
+audio_00044.TextGrid,⚠️ Short durations,77,1 phonemes < 10ms
+audio_00045.TextGrid,⚠️ Short durations,69,1 phonemes < 10ms
+audio_00046.TextGrid,⚠️ Short durations,70,1 phonemes < 10ms
+audio_00047.TextGrid,⚠️ Short durations,97,1 phonemes < 10ms
+audio_00049.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_00050.TextGrid,✅ OK,103,None
+audio_00051.TextGrid,✅ OK,50,None
+audio_00052.TextGrid,✅ OK,70,None
+audio_00053.TextGrid,✅ OK,61,None
+audio_00054.TextGrid,✅ OK,62,None
+audio_00055.TextGrid,✅ OK,45,None
+audio_00056.TextGrid,⚠️ Short durations,89,1 phonemes < 10ms
+audio_00057.TextGrid,✅ OK,70,None
+audio_00058.TextGrid,✅ OK,102,None
+audio_00059.TextGrid,✅ OK,51,None
+audio_00060.TextGrid,✅ OK,53,None
+audio_00061.TextGrid,✅ OK,76,None
+audio_00062.TextGrid,✅ OK,78,None
+audio_00063.TextGrid,⚠️ Short durations,65,1 phonemes < 10ms
+audio_00064.TextGrid,✅ OK,59,None
+audio_00065.TextGrid,⚠️ Short durations,105,1 phonemes < 10ms
+audio_00066.TextGrid,⚠️ Short durations,124,1 phonemes < 10ms
+audio_00067.TextGrid,✅ OK,82,None
+audio_00068.TextGrid,✅ OK,57,None
+audio_00069.TextGrid,✅ OK,78,None
+audio_00070.TextGrid,✅ OK,44,None
+audio_00071.TextGrid,✅ OK,42,None
+audio_00072.TextGrid,⚠️ Short durations,84,1 phonemes < 10ms
+audio_00073.TextGrid,✅ OK,44,None
+audio_00074.TextGrid,✅ OK,75,None
+audio_00075.TextGrid,✅ OK,57,None
+audio_00077.TextGrid,✅ OK,98,None
+audio_00078.TextGrid,⚠️ Short durations,72,1 phonemes < 10ms
+audio_00079.TextGrid,✅ OK,83,None
+audio_00080.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_00081.TextGrid,✅ OK,67,None
+audio_00082.TextGrid,✅ OK,47,None
+audio_00083.TextGrid,⚠️ Short durations,49,1 phonemes < 10ms
+audio_00084.TextGrid,✅ OK,58,None
+audio_00085.TextGrid,✅ OK,82,None
+audio_00086.TextGrid,✅ OK,58,None
+audio_00087.TextGrid,✅ OK,73,None
+audio_00088.TextGrid,✅ OK,70,None
+audio_00089.TextGrid,✅ OK,57,None
+audio_00090.TextGrid,✅ OK,38,None
+audio_00091.TextGrid,✅ OK,96,None
+audio_00092.TextGrid,✅ OK,104,None
+audio_00093.TextGrid,✅ OK,51,None
+audio_00094.TextGrid,✅ OK,47,None
+audio_00095.TextGrid,✅ OK,101,None
+audio_00096.TextGrid,✅ OK,126,None
+audio_00097.TextGrid,✅ OK,49,None
+audio_00098.TextGrid,✅ OK,63,None
+audio_00099.TextGrid,✅ OK,121,None
+audio_00100.TextGrid,✅ OK,68,None
+audio_00101.TextGrid,✅ OK,64,None
+audio_00102.TextGrid,✅ OK,89,None
+audio_00103.TextGrid,✅ OK,70,None
+audio_00104.TextGrid,✅ OK,47,None
+audio_00105.TextGrid,✅ OK,29,None
+audio_00106.TextGrid,✅ OK,49,None
+audio_00107.TextGrid,✅ OK,51,None
+audio_00108.TextGrid,✅ OK,60,None
+audio_00109.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_00110.TextGrid,✅ OK,99,None
+audio_00111.TextGrid,✅ OK,73,None
+audio_00112.TextGrid,✅ OK,63,None
+audio_00113.TextGrid,✅ OK,73,None
+audio_00114.TextGrid,✅ OK,79,None
+audio_00115.TextGrid,✅ OK,80,None
+audio_00116.TextGrid,✅ OK,99,None
+audio_00117.TextGrid,✅ OK,101,None
+audio_00118.TextGrid,✅ OK,99,None
+audio_00119.TextGrid,✅ OK,53,None
+audio_00120.TextGrid,✅ OK,69,None
+audio_00121.TextGrid,✅ OK,84,None
+audio_00122.TextGrid,✅ OK,72,None
+audio_00123.TextGrid,✅ OK,118,None
+audio_00124.TextGrid,✅ OK,106,None
+audio_00125.TextGrid,✅ OK,48,None
+audio_00126.TextGrid,⚠️ Short durations,46,1 phonemes < 10ms
+audio_00127.TextGrid,✅ OK,76,None
+audio_00128.TextGrid,✅ OK,70,None
+audio_00129.TextGrid,✅ OK,54,None
+audio_00130.TextGrid,✅ OK,70,None
+audio_00131.TextGrid,✅ OK,46,None
+audio_00132.TextGrid,✅ OK,69,None
+audio_00133.TextGrid,✅ OK,67,None
+audio_00134.TextGrid,✅ OK,63,None
+audio_00135.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_00136.TextGrid,✅ OK,92,None
+audio_00137.TextGrid,✅ OK,29,None
+audio_00138.TextGrid,✅ OK,71,None
+audio_00139.TextGrid,✅ OK,41,None
+audio_00140.TextGrid,✅ OK,77,None
+audio_00141.TextGrid,✅ OK,64,None
+audio_00142.TextGrid,✅ OK,116,None
+audio_00143.TextGrid,✅ OK,79,None
+audio_00144.TextGrid,✅ OK,74,None
+audio_00145.TextGrid,✅ OK,68,None
+audio_00146.TextGrid,✅ OK,53,None
+audio_00147.TextGrid,✅ OK,69,None
+audio_00148.TextGrid,✅ OK,85,None
+audio_00149.TextGrid,✅ OK,70,None
+audio_00150.TextGrid,✅ OK,58,None
+audio_00151.TextGrid,✅ OK,63,None
+audio_00152.TextGrid,✅ OK,110,None
+audio_00153.TextGrid,✅ OK,90,None
+audio_00154.TextGrid,✅ OK,79,None
+audio_00155.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_00156.TextGrid,⚠️ Short durations,78,1 phonemes < 10ms
+audio_00157.TextGrid,✅ OK,88,None
+audio_00158.TextGrid,✅ OK,32,None
+audio_00159.TextGrid,✅ OK,44,None
+audio_00160.TextGrid,✅ OK,37,None
+audio_00161.TextGrid,✅ OK,60,None
+audio_00162.TextGrid,✅ OK,43,None
+audio_00164.TextGrid,✅ OK,30,None
+audio_00165.TextGrid,✅ OK,51,None
+audio_00166.TextGrid,✅ OK,43,None
+audio_00167.TextGrid,✅ OK,90,None
+audio_00168.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_00169.TextGrid,✅ OK,82,None
+audio_00170.TextGrid,✅ OK,36,None
+audio_00171.TextGrid,✅ OK,50,None
+audio_00172.TextGrid,✅ OK,117,None
+audio_00173.TextGrid,⚠️ Short durations,71,1 phonemes < 10ms
+audio_00174.TextGrid,✅ OK,65,None
+audio_00175.TextGrid,✅ OK,58,None
+audio_00176.TextGrid,⚠️ Short durations,87,2 phonemes < 10ms
+audio_00177.TextGrid,✅ OK,57,None
+audio_00178.TextGrid,✅ OK,32,None
+audio_00179.TextGrid,✅ OK,70,None
+audio_00180.TextGrid,✅ OK,50,None
+audio_00181.TextGrid,⚠️ Short durations,58,1 phonemes < 10ms
+audio_00182.TextGrid,✅ OK,110,None
+audio_00183.TextGrid,✅ OK,96,None
+audio_00184.TextGrid,✅ OK,59,None
+audio_00185.TextGrid,✅ OK,31,None
+audio_00186.TextGrid,✅ OK,82,None
+audio_00187.TextGrid,✅ OK,49,None
+audio_00188.TextGrid,⚠️ Short durations,84,2 phonemes < 10ms
+audio_00189.TextGrid,✅ OK,62,None
+audio_00190.TextGrid,✅ OK,71,None
+audio_00191.TextGrid,⚠️ Short durations,79,3 phonemes < 10ms
+audio_00192.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_00193.TextGrid,✅ OK,36,None
+audio_00194.TextGrid,✅ OK,34,None
+audio_00195.TextGrid,⚠️ Short durations,30,1 phonemes < 10ms
+audio_00196.TextGrid,✅ OK,36,None
+audio_00197.TextGrid,✅ OK,56,None
+audio_00198.TextGrid,✅ OK,69,None
+audio_00199.TextGrid,✅ OK,64,None
+audio_00200.TextGrid,✅ OK,65,None
+audio_00201.TextGrid,✅ OK,141,None
+audio_00202.TextGrid,✅ OK,90,None
+audio_00203.TextGrid,⚠️ Short durations,112,2 phonemes < 10ms
+audio_00204.TextGrid,✅ OK,54,None
+audio_00205.TextGrid,⚠️ Short durations,35,1 phonemes < 10ms
+audio_00206.TextGrid,✅ OK,80,None
+audio_00207.TextGrid,✅ OK,71,None
+audio_00208.TextGrid,⚠️ Short durations,59,2 phonemes < 10ms
+audio_00209.TextGrid,✅ OK,33,None
+audio_00210.TextGrid,✅ OK,59,None
+audio_00211.TextGrid,✅ OK,33,None
+audio_00212.TextGrid,⚠️ Short durations,63,1 phonemes < 10ms
+audio_00213.TextGrid,✅ OK,58,None
+audio_00214.TextGrid,⚠️ Short durations,110,1 phonemes < 10ms
+audio_00215.TextGrid,✅ OK,62,None
+audio_00216.TextGrid,✅ OK,62,None
+audio_00217.TextGrid,⚠️ Short durations,31,1 phonemes < 10ms
+audio_00218.TextGrid,✅ OK,95,None
+audio_00219.TextGrid,✅ OK,66,None
+audio_00220.TextGrid,✅ OK,58,None
+audio_00221.TextGrid,✅ OK,110,None
+audio_00222.TextGrid,✅ OK,64,None
+audio_00223.TextGrid,✅ OK,117,None
+audio_00224.TextGrid,✅ OK,105,None
+audio_00225.TextGrid,✅ OK,51,None
+audio_00226.TextGrid,✅ OK,77,None
+audio_00227.TextGrid,✅ OK,66,None
+audio_00228.TextGrid,✅ OK,63,None
+audio_00229.TextGrid,✅ OK,57,None
+audio_00230.TextGrid,✅ OK,84,None
+audio_00231.TextGrid,✅ OK,70,None
+audio_00232.TextGrid,⚠️ Short durations,50,1 phonemes < 10ms
+audio_00233.TextGrid,✅ OK,47,None
+audio_00234.TextGrid,✅ OK,76,None
+audio_00235.TextGrid,✅ OK,91,None
+audio_00236.TextGrid,✅ OK,91,None
+audio_00237.TextGrid,✅ OK,59,None
+audio_00238.TextGrid,✅ OK,106,None
+audio_00239.TextGrid,✅ OK,84,None
+audio_00240.TextGrid,✅ OK,61,None
+audio_00241.TextGrid,✅ OK,46,None
+audio_00242.TextGrid,⚠️ Short durations,102,1 phonemes < 10ms
+audio_00243.TextGrid,✅ OK,91,None
+audio_00244.TextGrid,✅ OK,92,None
+audio_00245.TextGrid,✅ OK,53,None
+audio_00246.TextGrid,✅ OK,77,None
+audio_00247.TextGrid,✅ OK,67,None
+audio_00248.TextGrid,✅ OK,65,None
+audio_00249.TextGrid,⚠️ Short durations,77,2 phonemes < 10ms
+audio_00250.TextGrid,⚠️ Short durations,61,1 phonemes < 10ms
+audio_00251.TextGrid,✅ OK,72,None
+audio_00252.TextGrid,✅ OK,48,None
+audio_00253.TextGrid,⚠️ Short durations,69,1 phonemes < 10ms
+audio_00254.TextGrid,✅ OK,94,None
+audio_00255.TextGrid,✅ OK,72,None
+audio_00256.TextGrid,⚠️ Short durations,127,2 phonemes < 10ms
+audio_00257.TextGrid,✅ OK,89,None
+audio_00258.TextGrid,✅ OK,85,None
+audio_00259.TextGrid,✅ OK,14,None
+audio_00260.TextGrid,✅ OK,84,None
+audio_00261.TextGrid,✅ OK,93,None
+audio_00262.TextGrid,⚠️ Short durations,123,1 phonemes < 10ms
+audio_00263.TextGrid,✅ OK,124,None
+audio_00264.TextGrid,✅ OK,81,None
+audio_00265.TextGrid,⚠️ Short durations,99,2 phonemes < 10ms
+audio_00266.TextGrid,✅ OK,75,None
+audio_00267.TextGrid,✅ OK,103,None
+audio_00268.TextGrid,✅ OK,95,None
+audio_00269.TextGrid,✅ OK,93,None
+audio_00270.TextGrid,✅ OK,96,None
+audio_00271.TextGrid,✅ OK,106,None
+audio_00272.TextGrid,✅ OK,58,None
+audio_00273.TextGrid,✅ OK,80,None
+audio_00274.TextGrid,✅ OK,86,None
+audio_00275.TextGrid,✅ OK,96,None
+audio_00276.TextGrid,✅ OK,33,None
+audio_00277.TextGrid,✅ OK,91,None
+audio_00278.TextGrid,✅ OK,81,None
+audio_00279.TextGrid,✅ OK,49,None
+audio_00280.TextGrid,✅ OK,99,None
+audio_00281.TextGrid,✅ OK,43,None
+audio_00282.TextGrid,✅ OK,81,None
+audio_00284.TextGrid,⚠️ Short durations,91,1 phonemes < 10ms
+audio_00285.TextGrid,✅ OK,61,None
+audio_00286.TextGrid,✅ OK,46,None
+audio_00287.TextGrid,✅ OK,100,None
+audio_00288.TextGrid,✅ OK,64,None
+audio_00289.TextGrid,✅ OK,76,None
+audio_00290.TextGrid,✅ OK,80,None
+audio_00291.TextGrid,✅ OK,38,None
+audio_00292.TextGrid,✅ OK,65,None
+audio_00293.TextGrid,✅ OK,53,None
+audio_00295.TextGrid,✅ OK,120,None
+audio_00296.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_00297.TextGrid,⚠️ Short durations,62,1 phonemes < 10ms
+audio_00298.TextGrid,✅ OK,65,None
+audio_00299.TextGrid,✅ OK,108,None
+audio_00300.TextGrid,⚠️ Short durations,117,3 phonemes < 10ms
+audio_00301.TextGrid,✅ OK,65,None
+audio_00302.TextGrid,✅ OK,120,None
+audio_00303.TextGrid,⚠️ Short durations,107,2 phonemes < 10ms
+audio_00304.TextGrid,✅ OK,64,None
+audio_00305.TextGrid,✅ OK,80,None
+audio_00306.TextGrid,✅ OK,79,None
+audio_00307.TextGrid,✅ OK,83,None
+audio_00308.TextGrid,✅ OK,96,None
+audio_00309.TextGrid,✅ OK,46,None
+audio_00310.TextGrid,⚠️ Short durations,43,1 phonemes < 10ms
+audio_00311.TextGrid,✅ OK,62,None
+audio_00312.TextGrid,✅ OK,72,None
+audio_00313.TextGrid,✅ OK,55,None
+audio_00314.TextGrid,✅ OK,111,None
+audio_00315.TextGrid,⚠️ Short durations,70,2 phonemes < 10ms
+audio_00316.TextGrid,✅ OK,69,None
+audio_00317.TextGrid,✅ OK,124,None
+audio_00318.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_00319.TextGrid,✅ OK,42,None
+audio_00320.TextGrid,✅ OK,55,None
+audio_00321.TextGrid,✅ OK,22,None
+audio_00322.TextGrid,✅ OK,38,None
+audio_00323.TextGrid,⚠️ Short durations,102,1 phonemes < 10ms
+audio_00324.TextGrid,✅ OK,64,None
+audio_00325.TextGrid,⚠️ Short durations,65,2 phonemes < 10ms
+audio_00326.TextGrid,✅ OK,70,None
+audio_00327.TextGrid,⚠️ Short durations,84,1 phonemes < 10ms
+audio_00328.TextGrid,✅ OK,57,None
+audio_00329.TextGrid,✅ OK,105,None
+audio_00330.TextGrid,⚠️ Short durations,77,1 phonemes < 10ms
+audio_00331.TextGrid,⚠️ Short durations,67,1 phonemes < 10ms
+audio_00332.TextGrid,✅ OK,54,None
+audio_00333.TextGrid,✅ OK,107,None
+audio_00334.TextGrid,✅ OK,59,None
+audio_00335.TextGrid,⚠️ Short durations,86,1 phonemes < 10ms
+audio_00336.TextGrid,✅ OK,66,None
+audio_00337.TextGrid,⚠️ Short durations,97,1 phonemes < 10ms
+audio_00338.TextGrid,✅ OK,72,None
+audio_00339.TextGrid,✅ OK,87,None
+audio_00340.TextGrid,✅ OK,88,None
+audio_00341.TextGrid,✅ OK,63,None
+audio_00342.TextGrid,✅ OK,85,None
+audio_00343.TextGrid,⚠️ Short durations,72,1 phonemes < 10ms
+audio_00344.TextGrid,⚠️ Short durations,104,1 phonemes < 10ms
+audio_00345.TextGrid,✅ OK,84,None
+audio_00346.TextGrid,✅ OK,132,None
+audio_00347.TextGrid,✅ OK,109,None
+audio_00348.TextGrid,✅ OK,109,None
+audio_00349.TextGrid,✅ OK,70,None
+audio_00350.TextGrid,✅ OK,54,None
+audio_00351.TextGrid,⚠️ Short durations,90,2 phonemes < 10ms
+audio_00352.TextGrid,✅ OK,34,None
+audio_00353.TextGrid,✅ OK,105,None
+audio_00354.TextGrid,⚠️ Short durations,96,2 phonemes < 10ms
+audio_00355.TextGrid,✅ OK,87,None
+audio_00356.TextGrid,✅ OK,83,None
+audio_00357.TextGrid,✅ OK,37,None
+audio_00358.TextGrid,✅ OK,70,None
+audio_00359.TextGrid,✅ OK,126,None
+audio_00360.TextGrid,✅ OK,96,None
+audio_00361.TextGrid,✅ OK,88,None
+audio_00362.TextGrid,✅ OK,96,None
+audio_00363.TextGrid,⚠️ Short durations,44,3 phonemes < 10ms
+audio_00364.TextGrid,✅ OK,94,None
+audio_00365.TextGrid,✅ OK,80,None
+audio_00366.TextGrid,✅ OK,76,None
+audio_00367.TextGrid,✅ OK,101,None
+audio_00368.TextGrid,✅ OK,37,None
+audio_00369.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_00370.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_00371.TextGrid,⚠️ Short durations,111,2 phonemes < 10ms
+audio_00372.TextGrid,✅ OK,47,None
+audio_00373.TextGrid,✅ OK,63,None
+audio_00374.TextGrid,✅ OK,98,None
+audio_00375.TextGrid,⚠️ Short durations,117,1 phonemes < 10ms
+audio_00376.TextGrid,✅ OK,60,None
+audio_00377.TextGrid,✅ OK,47,None
+audio_00378.TextGrid,⚠️ Short durations,87,2 phonemes < 10ms
+audio_00379.TextGrid,✅ OK,130,None
+audio_00380.TextGrid,✅ OK,27,None
+audio_00381.TextGrid,✅ OK,86,None
+audio_00382.TextGrid,✅ OK,78,None
+audio_00383.TextGrid,✅ OK,35,None
+audio_00384.TextGrid,✅ OK,58,None
+audio_00385.TextGrid,✅ OK,62,None
+audio_00386.TextGrid,⚠️ Short durations,99,3 phonemes < 10ms
+audio_00387.TextGrid,✅ OK,54,None
+audio_00388.TextGrid,✅ OK,121,None
+audio_00389.TextGrid,✅ OK,86,None
+audio_00390.TextGrid,✅ OK,87,None
+audio_00391.TextGrid,✅ OK,73,None
+audio_00392.TextGrid,⚠️ Short durations,68,1 phonemes < 10ms
+audio_00393.TextGrid,✅ OK,57,None
+audio_00394.TextGrid,⚠️ Short durations,98,2 phonemes < 10ms
+audio_00395.TextGrid,✅ OK,91,None
+audio_00396.TextGrid,⚠️ Short durations,101,1 phonemes < 10ms
+audio_00397.TextGrid,⚠️ Short durations,65,1 phonemes < 10ms
+audio_00398.TextGrid,⚠️ Short durations,63,1 phonemes < 10ms
+audio_00399.TextGrid,⚠️ Short durations,125,1 phonemes < 10ms
+audio_00400.TextGrid,✅ OK,86,None
+audio_00401.TextGrid,⚠️ Short durations,66,1 phonemes < 10ms
+audio_00402.TextGrid,✅ OK,65,None
+audio_00403.TextGrid,⚠️ Short durations,68,1 phonemes < 10ms
+audio_00404.TextGrid,✅ OK,70,None
+audio_00405.TextGrid,✅ OK,96,None
+audio_00406.TextGrid,⚠️ Short durations,125,1 phonemes < 10ms
+audio_00407.TextGrid,✅ OK,65,None
+audio_00408.TextGrid,✅ OK,83,None
+audio_00409.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_00410.TextGrid,✅ OK,93,None
+audio_00411.TextGrid,⚠️ Short durations,139,1 phonemes < 10ms
+audio_00412.TextGrid,✅ OK,67,None
+audio_00413.TextGrid,⚠️ Short durations,109,1 phonemes < 10ms
+audio_00414.TextGrid,⚠️ Short durations,97,1 phonemes < 10ms
+audio_00415.TextGrid,✅ OK,65,None
+audio_00416.TextGrid,✅ OK,95,None
+audio_00417.TextGrid,✅ OK,131,None
+audio_00418.TextGrid,⚠️ Short durations,90,1 phonemes < 10ms
+audio_00419.TextGrid,✅ OK,47,None
+audio_00420.TextGrid,✅ OK,115,None
+audio_00421.TextGrid,✅ OK,44,None
+audio_00422.TextGrid,✅ OK,94,None
+audio_00423.TextGrid,✅ OK,55,None
+audio_00424.TextGrid,✅ OK,117,None
+audio_00425.TextGrid,✅ OK,176,None
+audio_00426.TextGrid,✅ OK,128,None
+audio_00427.TextGrid,⚠️ Short durations,117,2 phonemes < 10ms
+audio_00428.TextGrid,✅ OK,56,None
+audio_00429.TextGrid,✅ OK,123,None
+audio_00430.TextGrid,✅ OK,97,None
+audio_00431.TextGrid,⚠️ Short durations,104,1 phonemes < 10ms
+audio_00432.TextGrid,✅ OK,77,None
+audio_00433.TextGrid,✅ OK,72,None
+audio_00434.TextGrid,✅ OK,51,None
+audio_00435.TextGrid,✅ OK,115,None
+audio_00436.TextGrid,✅ OK,101,None
+audio_00437.TextGrid,✅ OK,54,None
+audio_00438.TextGrid,✅ OK,53,None
+audio_00439.TextGrid,✅ OK,104,None
+audio_00440.TextGrid,✅ OK,97,None
+audio_00441.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_00442.TextGrid,✅ OK,68,None
+audio_00443.TextGrid,✅ OK,94,None
+audio_00444.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_00445.TextGrid,✅ OK,113,None
+audio_00446.TextGrid,✅ OK,98,None
+audio_00447.TextGrid,⚠️ Short durations,129,1 phonemes < 10ms
+audio_00448.TextGrid,⚠️ Short durations,50,1 phonemes < 10ms
+audio_00449.TextGrid,✅ OK,55,None
+audio_00450.TextGrid,✅ OK,49,None
+audio_00451.TextGrid,✅ OK,109,None
+audio_00452.TextGrid,✅ OK,80,None
+audio_00453.TextGrid,✅ OK,56,None
+audio_00454.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_00455.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_00456.TextGrid,✅ OK,94,None
+audio_00457.TextGrid,✅ OK,131,None
+audio_00458.TextGrid,✅ OK,124,None
+audio_00459.TextGrid,⚠️ Short durations,87,2 phonemes < 10ms
+audio_00460.TextGrid,⚠️ Short durations,112,1 phonemes < 10ms
+audio_00461.TextGrid,✅ OK,103,None
+audio_00462.TextGrid,✅ OK,94,None
+audio_00463.TextGrid,⚠️ Short durations,86,1 phonemes < 10ms
+audio_00464.TextGrid,⚠️ Short durations,111,1 phonemes < 10ms
+audio_00465.TextGrid,✅ OK,64,None
+audio_00466.TextGrid,⚠️ Short durations,95,1 phonemes < 10ms
+audio_00467.TextGrid,✅ OK,153,None
+audio_00468.TextGrid,✅ OK,116,None
+audio_00469.TextGrid,✅ OK,100,None
+audio_00470.TextGrid,✅ OK,74,None
+audio_00471.TextGrid,⚠️ Short durations,72,1 phonemes < 10ms
+audio_00472.TextGrid,⚠️ Short durations,134,1 phonemes < 10ms
+audio_00473.TextGrid,⚠️ Short durations,83,1 phonemes < 10ms
+audio_00474.TextGrid,⚠️ Short durations,105,1 phonemes < 10ms
+audio_00475.TextGrid,✅ OK,121,None
+audio_00476.TextGrid,✅ OK,105,None
+audio_00477.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_00478.TextGrid,⚠️ Short durations,108,1 phonemes < 10ms
+audio_00479.TextGrid,✅ OK,72,None
+audio_00480.TextGrid,✅ OK,109,None
+audio_00481.TextGrid,✅ OK,77,None
+audio_00482.TextGrid,⚠️ Short durations,84,1 phonemes < 10ms
+audio_00483.TextGrid,✅ OK,79,None
+audio_00484.TextGrid,✅ OK,89,None
+audio_00485.TextGrid,✅ OK,85,None
+audio_00486.TextGrid,✅ OK,58,None
+audio_00487.TextGrid,✅ OK,87,None
+audio_00488.TextGrid,✅ OK,80,None
+audio_00489.TextGrid,✅ OK,73,None
+audio_00490.TextGrid,✅ OK,65,None
+audio_00491.TextGrid,✅ OK,91,None
+audio_00492.TextGrid,✅ OK,133,None
+audio_00493.TextGrid,⚠️ Short durations,122,1 phonemes < 10ms
+audio_00494.TextGrid,✅ OK,85,None
+audio_00495.TextGrid,✅ OK,152,None
+audio_00496.TextGrid,✅ OK,116,None
+audio_00497.TextGrid,⚠️ Short durations,157,2 phonemes < 10ms
+audio_00498.TextGrid,✅ OK,95,None
+audio_00499.TextGrid,✅ OK,52,None
+audio_00500.TextGrid,✅ OK,90,None
+audio_00501.TextGrid,✅ OK,77,None
+audio_00502.TextGrid,⚠️ Short durations,64,1 phonemes < 10ms
+audio_00503.TextGrid,✅ OK,32,None
+audio_00504.TextGrid,✅ OK,69,None
+audio_00505.TextGrid,✅ OK,59,None
+audio_00506.TextGrid,✅ OK,78,None
+audio_00507.TextGrid,✅ OK,59,None
+audio_00508.TextGrid,✅ OK,81,None
+audio_00509.TextGrid,✅ OK,60,None
+audio_00510.TextGrid,✅ OK,58,None
+audio_00511.TextGrid,✅ OK,142,None
+audio_00512.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_00513.TextGrid,⚠️ Short durations,115,1 phonemes < 10ms
+audio_00514.TextGrid,✅ OK,46,None
+audio_00515.TextGrid,✅ OK,47,None
+audio_00516.TextGrid,✅ OK,97,None
+audio_00517.TextGrid,⚠️ Short durations,88,1 phonemes < 10ms
+audio_00518.TextGrid,✅ OK,64,None
+audio_00519.TextGrid,⚠️ Short durations,94,1 phonemes < 10ms
+audio_00520.TextGrid,✅ OK,81,None
+audio_00521.TextGrid,⚠️ Short durations,101,1 phonemes < 10ms
+audio_00522.TextGrid,✅ OK,45,None
+audio_00523.TextGrid,✅ OK,93,None
+audio_00524.TextGrid,✅ OK,77,None
+audio_00525.TextGrid,✅ OK,61,None
+audio_00526.TextGrid,✅ OK,65,None
+audio_00527.TextGrid,✅ OK,144,None
+audio_00528.TextGrid,✅ OK,60,None
+audio_00529.TextGrid,✅ OK,109,None
+audio_00530.TextGrid,✅ OK,82,None
+audio_00531.TextGrid,✅ OK,104,None
+audio_00532.TextGrid,✅ OK,47,None
+audio_00533.TextGrid,✅ OK,88,None
+audio_00534.TextGrid,✅ OK,63,None
+audio_00535.TextGrid,⚠️ Short durations,110,1 phonemes < 10ms
+audio_00536.TextGrid,✅ OK,108,None
+audio_00537.TextGrid,✅ OK,70,None
+audio_00538.TextGrid,✅ OK,88,None
+audio_00539.TextGrid,⚠️ Short durations,152,1 phonemes < 10ms
+audio_00540.TextGrid,⚠️ Short durations,77,1 phonemes < 10ms
+audio_00541.TextGrid,✅ OK,127,None
+audio_00542.TextGrid,✅ OK,122,None
+audio_00543.TextGrid,✅ OK,59,None
+audio_00544.TextGrid,⚠️ Short durations,82,1 phonemes < 10ms
+audio_00545.TextGrid,✅ OK,132,None
+audio_00546.TextGrid,✅ OK,73,None
+audio_00547.TextGrid,✅ OK,108,None
+audio_00548.TextGrid,✅ OK,58,None
+audio_00549.TextGrid,⚠️ Short durations,51,1 phonemes < 10ms
+audio_00550.TextGrid,✅ OK,69,None
+audio_00551.TextGrid,✅ OK,57,None
+audio_00552.TextGrid,✅ OK,108,None
+audio_00553.TextGrid,✅ OK,46,None
+audio_00554.TextGrid,✅ OK,136,None
+audio_00555.TextGrid,✅ OK,88,None
+audio_00556.TextGrid,✅ OK,53,None
+audio_00557.TextGrid,✅ OK,77,None
+audio_00558.TextGrid,✅ OK,55,None
+audio_00559.TextGrid,✅ OK,166,None
+audio_00560.TextGrid,⚠️ Short durations,99,1 phonemes < 10ms
+audio_00561.TextGrid,✅ OK,43,None
+audio_00562.TextGrid,⚠️ Short durations,144,1 phonemes < 10ms
+audio_00563.TextGrid,✅ OK,99,None
+audio_00564.TextGrid,✅ OK,91,None
+audio_00565.TextGrid,✅ OK,74,None
+audio_00566.TextGrid,✅ OK,76,None
+audio_00567.TextGrid,✅ OK,95,None
+audio_00568.TextGrid,✅ OK,77,None
+audio_00569.TextGrid,✅ OK,55,None
+audio_00570.TextGrid,✅ OK,150,None
+audio_00571.TextGrid,✅ OK,103,None
+audio_00572.TextGrid,✅ OK,81,None
+audio_00573.TextGrid,✅ OK,74,None
+audio_00574.TextGrid,✅ OK,70,None
+audio_00575.TextGrid,✅ OK,72,None
+audio_00576.TextGrid,✅ OK,52,None
+audio_00577.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_00578.TextGrid,⚠️ Short durations,114,2 phonemes < 10ms
+audio_00579.TextGrid,✅ OK,65,None
+audio_00580.TextGrid,✅ OK,100,None
+audio_00581.TextGrid,⚠️ Short durations,75,1 phonemes < 10ms
+audio_00582.TextGrid,✅ OK,71,None
+audio_00583.TextGrid,✅ OK,84,None
+audio_00584.TextGrid,✅ OK,85,None
+audio_00585.TextGrid,⚠️ Short durations,91,1 phonemes < 10ms
+audio_00586.TextGrid,✅ OK,91,None
+audio_00587.TextGrid,✅ OK,44,None
+audio_00588.TextGrid,✅ OK,42,None
+audio_00589.TextGrid,⚠️ Short durations,100,1 phonemes < 10ms
+audio_00590.TextGrid,✅ OK,71,None
+audio_00591.TextGrid,✅ OK,48,None
+audio_00592.TextGrid,✅ OK,52,None
+audio_00593.TextGrid,✅ OK,46,None
+audio_00594.TextGrid,✅ OK,56,None
+audio_00595.TextGrid,✅ OK,116,None
+audio_00596.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_00597.TextGrid,✅ OK,37,None
+audio_00598.TextGrid,✅ OK,48,None
+audio_00599.TextGrid,✅ OK,98,None
+audio_00600.TextGrid,✅ OK,80,None
+audio_00601.TextGrid,✅ OK,135,None
+audio_00602.TextGrid,✅ OK,125,None
+audio_00603.TextGrid,✅ OK,45,None
+audio_00604.TextGrid,⚠️ Short durations,90,1 phonemes < 10ms
+audio_00605.TextGrid,✅ OK,53,None
+audio_00606.TextGrid,✅ OK,107,None
+audio_00607.TextGrid,✅ OK,111,None
+audio_00608.TextGrid,⚠️ Short durations,175,2 phonemes < 10ms
+audio_00609.TextGrid,✅ OK,114,None
+audio_00610.TextGrid,✅ OK,46,None
+audio_00611.TextGrid,✅ OK,96,None
+audio_00612.TextGrid,✅ OK,60,None
+audio_00613.TextGrid,✅ OK,122,None
+audio_00614.TextGrid,✅ OK,69,None
+audio_00615.TextGrid,⚠️ Short durations,115,5 phonemes < 10ms
+audio_00616.TextGrid,✅ OK,42,None
+audio_00617.TextGrid,✅ OK,48,None
+audio_00618.TextGrid,✅ OK,55,None
+audio_00619.TextGrid,✅ OK,82,None
+audio_00620.TextGrid,✅ OK,86,None
+audio_00621.TextGrid,✅ OK,55,None
+audio_00622.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_00623.TextGrid,✅ OK,69,None
+audio_00624.TextGrid,✅ OK,74,None
+audio_00625.TextGrid,✅ OK,94,None
+audio_00626.TextGrid,✅ OK,73,None
+audio_00627.TextGrid,✅ OK,99,None
+audio_00628.TextGrid,✅ OK,113,None
+audio_00629.TextGrid,✅ OK,113,None
+audio_00630.TextGrid,✅ OK,95,None
+audio_00631.TextGrid,✅ OK,82,None
+audio_00632.TextGrid,✅ OK,65,None
+audio_00633.TextGrid,✅ OK,63,None
+audio_00634.TextGrid,⚠️ Short durations,85,1 phonemes < 10ms
+audio_00635.TextGrid,✅ OK,71,None
+audio_00636.TextGrid,✅ OK,86,None
+audio_00637.TextGrid,✅ OK,75,None
+audio_00638.TextGrid,✅ OK,88,None
+audio_00639.TextGrid,✅ OK,129,None
+audio_00640.TextGrid,⚠️ Short durations,106,2 phonemes < 10ms
+audio_00641.TextGrid,✅ OK,73,None
+audio_00642.TextGrid,✅ OK,99,None
+audio_00643.TextGrid,✅ OK,111,None
+audio_00644.TextGrid,⚠️ Short durations,104,1 phonemes < 10ms
+audio_00645.TextGrid,✅ OK,51,None
+audio_00646.TextGrid,⚠️ Short durations,91,2 phonemes < 10ms
+audio_00647.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_00648.TextGrid,✅ OK,97,None
+audio_00649.TextGrid,✅ OK,70,None
+audio_00650.TextGrid,✅ OK,106,None
+audio_00651.TextGrid,✅ OK,98,None
+audio_00652.TextGrid,✅ OK,107,None
+audio_00653.TextGrid,✅ OK,115,None
+audio_00654.TextGrid,✅ OK,85,None
+audio_00655.TextGrid,⚠️ Short durations,81,2 phonemes < 10ms
+audio_00656.TextGrid,✅ OK,68,None
+audio_00657.TextGrid,✅ OK,90,None
+audio_00658.TextGrid,✅ OK,85,None
+audio_00659.TextGrid,✅ OK,82,None
+audio_00660.TextGrid,✅ OK,71,None
+audio_00661.TextGrid,✅ OK,52,None
+audio_00662.TextGrid,✅ OK,86,None
+audio_00663.TextGrid,✅ OK,127,None
+audio_00664.TextGrid,⚠️ Short durations,84,1 phonemes < 10ms
+audio_00665.TextGrid,✅ OK,55,None
+audio_00666.TextGrid,✅ OK,61,None
+audio_00667.TextGrid,✅ OK,81,None
+audio_00668.TextGrid,✅ OK,53,None
+audio_00669.TextGrid,✅ OK,132,None
+audio_00670.TextGrid,⚠️ Short durations,100,1 phonemes < 10ms
+audio_00671.TextGrid,✅ OK,84,None
+audio_00672.TextGrid,✅ OK,122,None
+audio_00673.TextGrid,✅ OK,81,None
+audio_00674.TextGrid,✅ OK,77,None
+audio_00675.TextGrid,⚠️ Short durations,135,1 phonemes < 10ms
+audio_00676.TextGrid,✅ OK,89,None
+audio_00677.TextGrid,✅ OK,75,None
+audio_00678.TextGrid,✅ OK,47,None
+audio_00679.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_00680.TextGrid,⚠️ Short durations,79,2 phonemes < 10ms
+audio_00681.TextGrid,✅ OK,82,None
+audio_00682.TextGrid,⚠️ Short durations,70,1 phonemes < 10ms
+audio_00683.TextGrid,✅ OK,68,None
+audio_00684.TextGrid,✅ OK,73,None
+audio_00685.TextGrid,✅ OK,97,None
+audio_00686.TextGrid,✅ OK,56,None
+audio_00687.TextGrid,✅ OK,98,None
+audio_00688.TextGrid,✅ OK,81,None
+audio_00689.TextGrid,✅ OK,53,None
+audio_00690.TextGrid,✅ OK,46,None
+audio_00691.TextGrid,⚠️ Short durations,101,2 phonemes < 10ms
+audio_00692.TextGrid,✅ OK,102,None
+audio_00693.TextGrid,✅ OK,74,None
+audio_00694.TextGrid,✅ OK,70,None
+audio_00695.TextGrid,✅ OK,116,None
+audio_00696.TextGrid,✅ OK,48,None
+audio_00697.TextGrid,⚠️ Short durations,57,1 phonemes < 10ms
+audio_00698.TextGrid,✅ OK,49,None
+audio_00699.TextGrid,✅ OK,73,None
+audio_00700.TextGrid,✅ OK,108,None
+audio_00701.TextGrid,✅ OK,66,None
+audio_00702.TextGrid,✅ OK,56,None
+audio_00703.TextGrid,✅ OK,63,None
+audio_00704.TextGrid,✅ OK,69,None
+audio_00705.TextGrid,⚠️ Short durations,61,1 phonemes < 10ms
+audio_00706.TextGrid,⚠️ Short durations,132,1 phonemes < 10ms
+audio_00707.TextGrid,✅ OK,55,None
+audio_00708.TextGrid,⚠️ Short durations,82,1 phonemes < 10ms
+audio_00709.TextGrid,✅ OK,42,None
+audio_00710.TextGrid,✅ OK,80,None
+audio_00711.TextGrid,✅ OK,57,None
+audio_00712.TextGrid,⚠️ Short durations,58,1 phonemes < 10ms
+audio_00713.TextGrid,✅ OK,93,None
+audio_00714.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_00715.TextGrid,✅ OK,56,None
+audio_00716.TextGrid,✅ OK,117,None
+audio_00717.TextGrid,⚠️ Short durations,74,1 phonemes < 10ms
+audio_00718.TextGrid,✅ OK,48,None
+audio_00719.TextGrid,✅ OK,39,None
+audio_00720.TextGrid,✅ OK,77,None
+audio_00721.TextGrid,✅ OK,76,None
+audio_00722.TextGrid,✅ OK,61,None
+audio_00723.TextGrid,✅ OK,63,None
+audio_00724.TextGrid,⚠️ Short durations,66,1 phonemes < 10ms
+audio_00725.TextGrid,✅ OK,65,None
+audio_00726.TextGrid,✅ OK,86,None
+audio_00727.TextGrid,✅ OK,70,None
+audio_00728.TextGrid,✅ OK,61,None
+audio_00729.TextGrid,✅ OK,66,None
+audio_00730.TextGrid,⚠️ Short durations,98,5 phonemes < 10ms
+audio_00731.TextGrid,⚠️ Short durations,107,1 phonemes < 10ms
+audio_00732.TextGrid,✅ OK,70,None
+audio_00733.TextGrid,✅ OK,70,None
+audio_00734.TextGrid,✅ OK,92,None
+audio_00735.TextGrid,✅ OK,62,None
+audio_00736.TextGrid,✅ OK,47,None
+audio_00737.TextGrid,✅ OK,52,None
+audio_00738.TextGrid,✅ OK,75,None
+audio_00739.TextGrid,✅ OK,85,None
+audio_00740.TextGrid,✅ OK,46,None
+audio_00741.TextGrid,✅ OK,70,None
+audio_00742.TextGrid,✅ OK,94,None
+audio_00743.TextGrid,✅ OK,43,None
+audio_00744.TextGrid,✅ OK,69,None
+audio_00745.TextGrid,✅ OK,50,None
+audio_00746.TextGrid,✅ OK,100,None
+audio_00747.TextGrid,✅ OK,88,None
+audio_00748.TextGrid,✅ OK,66,None
+audio_00749.TextGrid,✅ OK,85,None
+audio_00750.TextGrid,✅ OK,79,None
+audio_00751.TextGrid,✅ OK,54,None
+audio_00752.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_00753.TextGrid,✅ OK,134,None
+audio_00754.TextGrid,⚠️ Short durations,69,1 phonemes < 10ms
+audio_00755.TextGrid,✅ OK,47,None
+audio_00756.TextGrid,✅ OK,100,None
+audio_00757.TextGrid,✅ OK,126,None
+audio_00758.TextGrid,✅ OK,81,None
+audio_00759.TextGrid,✅ OK,135,None
+audio_00760.TextGrid,✅ OK,71,None
+audio_00761.TextGrid,✅ OK,67,None
+audio_00762.TextGrid,✅ OK,48,None
+audio_00763.TextGrid,✅ OK,63,None
+audio_00764.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_00765.TextGrid,✅ OK,63,None
+audio_00766.TextGrid,✅ OK,36,None
+audio_00767.TextGrid,✅ OK,60,None
+audio_00768.TextGrid,✅ OK,55,None
+audio_00769.TextGrid,✅ OK,75,None
+audio_00770.TextGrid,✅ OK,53,None
+audio_00771.TextGrid,⚠️ Short durations,102,1 phonemes < 10ms
+audio_00772.TextGrid,✅ OK,58,None
+audio_00773.TextGrid,✅ OK,59,None
+audio_00774.TextGrid,✅ OK,100,None
+audio_00775.TextGrid,✅ OK,62,None
+audio_00776.TextGrid,✅ OK,76,None
+audio_00777.TextGrid,✅ OK,99,None
+audio_00778.TextGrid,✅ OK,130,None
+audio_00779.TextGrid,✅ OK,84,None
+audio_00780.TextGrid,✅ OK,85,None
+audio_00781.TextGrid,✅ OK,93,None
+audio_00782.TextGrid,⚠️ Short durations,68,2 phonemes < 10ms
+audio_00783.TextGrid,⚠️ Short durations,77,3 phonemes < 10ms
+audio_00784.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_00785.TextGrid,⚠️ Short durations,108,1 phonemes < 10ms
+audio_00786.TextGrid,✅ OK,114,None
+audio_00787.TextGrid,✅ OK,101,None
+audio_00788.TextGrid,✅ OK,167,None
+audio_00789.TextGrid,✅ OK,71,None
+audio_00790.TextGrid,⚠️ Short durations,115,1 phonemes < 10ms
+audio_00791.TextGrid,✅ OK,82,None
+audio_00792.TextGrid,✅ OK,92,None
+audio_00793.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_00794.TextGrid,✅ OK,110,None
+audio_00795.TextGrid,✅ OK,133,None
+audio_00796.TextGrid,✅ OK,61,None
+audio_00797.TextGrid,✅ OK,69,None
+audio_00798.TextGrid,⚠️ Short durations,104,1 phonemes < 10ms
+audio_00799.TextGrid,⚠️ Short durations,58,1 phonemes < 10ms
+audio_00800.TextGrid,✅ OK,66,None
+audio_00801.TextGrid,⚠️ Short durations,74,2 phonemes < 10ms
+audio_00802.TextGrid,✅ OK,88,None
+audio_00803.TextGrid,✅ OK,106,None
+audio_00804.TextGrid,✅ OK,63,None
+audio_00805.TextGrid,✅ OK,60,None
+audio_00806.TextGrid,✅ OK,107,None
+audio_00807.TextGrid,⚠️ Short durations,67,1 phonemes < 10ms
+audio_00808.TextGrid,⚠️ Short durations,84,2 phonemes < 10ms
+audio_00809.TextGrid,✅ OK,47,None
+audio_00810.TextGrid,✅ OK,120,None
+audio_00811.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_00812.TextGrid,✅ OK,70,None
+audio_00813.TextGrid,✅ OK,45,None
+audio_00814.TextGrid,✅ OK,80,None
+audio_00815.TextGrid,✅ OK,75,None
+audio_00816.TextGrid,✅ OK,110,None
+audio_00817.TextGrid,✅ OK,72,None
+audio_00818.TextGrid,✅ OK,86,None
+audio_00819.TextGrid,✅ OK,67,None
+audio_00820.TextGrid,✅ OK,113,None
+audio_00821.TextGrid,✅ OK,57,None
+audio_00822.TextGrid,⚠️ Short durations,61,1 phonemes < 10ms
+audio_00823.TextGrid,✅ OK,63,None
+audio_00825.TextGrid,✅ OK,88,None
+audio_00826.TextGrid,✅ OK,62,None
+audio_00827.TextGrid,✅ OK,53,None
+audio_00828.TextGrid,✅ OK,66,None
+audio_00829.TextGrid,✅ OK,74,None
+audio_00830.TextGrid,✅ OK,62,None
+audio_00831.TextGrid,⚠️ Short durations,98,2 phonemes < 10ms
+audio_00832.TextGrid,✅ OK,50,None
+audio_00833.TextGrid,✅ OK,79,None
+audio_00834.TextGrid,✅ OK,64,None
+audio_00835.TextGrid,✅ OK,81,None
+audio_00836.TextGrid,✅ OK,102,None
+audio_00837.TextGrid,✅ OK,51,None
+audio_00838.TextGrid,✅ OK,91,None
+audio_00839.TextGrid,✅ OK,102,None
+audio_00840.TextGrid,✅ OK,74,None
+audio_00841.TextGrid,✅ OK,70,None
+audio_00842.TextGrid,✅ OK,72,None
+audio_00843.TextGrid,✅ OK,82,None
+audio_00844.TextGrid,✅ OK,107,None
+audio_00845.TextGrid,✅ OK,83,None
+audio_00846.TextGrid,✅ OK,51,None
+audio_00847.TextGrid,✅ OK,50,None
+audio_00848.TextGrid,✅ OK,48,None
+audio_00849.TextGrid,✅ OK,58,None
+audio_00850.TextGrid,✅ OK,117,None
+audio_00851.TextGrid,✅ OK,101,None
+audio_00852.TextGrid,✅ OK,78,None
+audio_00853.TextGrid,✅ OK,63,None
+audio_00854.TextGrid,✅ OK,70,None
+audio_00855.TextGrid,✅ OK,118,None
+audio_00856.TextGrid,✅ OK,89,None
+audio_00857.TextGrid,✅ OK,90,None
+audio_00858.TextGrid,✅ OK,51,None
+audio_00859.TextGrid,✅ OK,58,None
+audio_00860.TextGrid,✅ OK,39,None
+audio_00861.TextGrid,✅ OK,66,None
+audio_00862.TextGrid,✅ OK,82,None
+audio_00863.TextGrid,✅ OK,52,None
+audio_00864.TextGrid,✅ OK,54,None
+audio_00865.TextGrid,✅ OK,54,None
+audio_00866.TextGrid,✅ OK,75,None
+audio_00867.TextGrid,✅ OK,107,None
+audio_00868.TextGrid,✅ OK,74,None
+audio_00869.TextGrid,✅ OK,85,None
+audio_00870.TextGrid,✅ OK,91,None
+audio_00871.TextGrid,✅ OK,57,None
+audio_00872.TextGrid,✅ OK,79,None
+audio_00873.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_00874.TextGrid,✅ OK,72,None
+audio_00875.TextGrid,✅ OK,88,None
+audio_00876.TextGrid,✅ OK,63,None
+audio_00877.TextGrid,✅ OK,62,None
+audio_00878.TextGrid,⚠️ Short durations,110,1 phonemes < 10ms
+audio_00879.TextGrid,✅ OK,53,None
+audio_00880.TextGrid,✅ OK,72,None
+audio_00881.TextGrid,✅ OK,80,None
+audio_00882.TextGrid,✅ OK,79,None
+audio_00883.TextGrid,⚠️ Short durations,97,1 phonemes < 10ms
+audio_00884.TextGrid,✅ OK,56,None
+audio_00885.TextGrid,✅ OK,57,None
+audio_00886.TextGrid,✅ OK,79,None
+audio_00887.TextGrid,⚠️ Short durations,74,1 phonemes < 10ms
+audio_00888.TextGrid,✅ OK,37,None
+audio_00889.TextGrid,✅ OK,77,None
+audio_00890.TextGrid,⚠️ Short durations,62,1 phonemes < 10ms
+audio_00891.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_00892.TextGrid,✅ OK,91,None
+audio_00893.TextGrid,✅ OK,78,None
+audio_00894.TextGrid,✅ OK,80,None
+audio_00895.TextGrid,✅ OK,51,None
+audio_00896.TextGrid,✅ OK,67,None
+audio_00897.TextGrid,✅ OK,85,None
+audio_00898.TextGrid,✅ OK,85,None
+audio_00899.TextGrid,✅ OK,99,None
+audio_00900.TextGrid,✅ OK,61,None
+audio_00901.TextGrid,✅ OK,43,None
+audio_00902.TextGrid,✅ OK,71,None
+audio_00903.TextGrid,✅ OK,74,None
+audio_00904.TextGrid,✅ OK,116,None
+audio_00905.TextGrid,✅ OK,97,None
+audio_00906.TextGrid,✅ OK,70,None
+audio_00907.TextGrid,✅ OK,69,None
+audio_00908.TextGrid,⚠️ Short durations,142,1 phonemes < 10ms
+audio_00909.TextGrid,✅ OK,116,None
+audio_00910.TextGrid,✅ OK,51,None
+audio_00911.TextGrid,✅ OK,86,None
+audio_00912.TextGrid,✅ OK,81,None
+audio_00913.TextGrid,✅ OK,106,None
+audio_00914.TextGrid,✅ OK,102,None
+audio_00915.TextGrid,⚠️ Short durations,62,1 phonemes < 10ms
+audio_00916.TextGrid,✅ OK,72,None
+audio_00917.TextGrid,✅ OK,48,None
+audio_00918.TextGrid,✅ OK,60,None
+audio_00919.TextGrid,✅ OK,72,None
+audio_00920.TextGrid,✅ OK,71,None
+audio_00921.TextGrid,✅ OK,77,None
+audio_00922.TextGrid,✅ OK,68,None
+audio_00923.TextGrid,⚠️ Short durations,121,1 phonemes < 10ms
+audio_00924.TextGrid,✅ OK,83,None
+audio_00925.TextGrid,✅ OK,73,None
+audio_00926.TextGrid,✅ OK,50,None
+audio_00927.TextGrid,✅ OK,56,None
+audio_00928.TextGrid,✅ OK,62,None
+audio_00929.TextGrid,✅ OK,62,None
+audio_00930.TextGrid,✅ OK,96,None
+audio_00931.TextGrid,✅ OK,83,None
+audio_00932.TextGrid,⚠️ Short durations,88,2 phonemes < 10ms
+audio_00933.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_00934.TextGrid,✅ OK,131,None
+audio_00935.TextGrid,✅ OK,43,None
+audio_00936.TextGrid,✅ OK,65,None
+audio_00937.TextGrid,⚠️ Short durations,56,1 phonemes < 10ms
+audio_00938.TextGrid,✅ OK,111,None
+audio_00939.TextGrid,✅ OK,80,None
+audio_00940.TextGrid,✅ OK,49,None
+audio_00941.TextGrid,✅ OK,44,None
+audio_00942.TextGrid,⚠️ Short durations,106,1 phonemes < 10ms
+audio_00943.TextGrid,✅ OK,69,None
+audio_00944.TextGrid,⚠️ Short durations,108,2 phonemes < 10ms
+audio_00945.TextGrid,⚠️ Short durations,86,2 phonemes < 10ms
+audio_00946.TextGrid,✅ OK,81,None
+audio_00947.TextGrid,⚠️ Short durations,56,1 phonemes < 10ms
+audio_00948.TextGrid,⚠️ Short durations,113,1 phonemes < 10ms
+audio_00949.TextGrid,✅ OK,101,None
+audio_00950.TextGrid,✅ OK,36,None
+audio_00951.TextGrid,✅ OK,75,None
+audio_00952.TextGrid,✅ OK,39,None
+audio_00953.TextGrid,✅ OK,74,None
+audio_00954.TextGrid,✅ OK,30,None
+audio_00955.TextGrid,✅ OK,49,None
+audio_00956.TextGrid,✅ OK,95,None
+audio_00957.TextGrid,⚠️ Short durations,68,1 phonemes < 10ms
+audio_00958.TextGrid,✅ OK,61,None
+audio_00959.TextGrid,✅ OK,81,None
+audio_00960.TextGrid,✅ OK,68,None
+audio_00961.TextGrid,✅ OK,59,None
+audio_00962.TextGrid,✅ OK,62,None
+audio_00963.TextGrid,✅ OK,50,None
+audio_00964.TextGrid,⚠️ Short durations,122,1 phonemes < 10ms
+audio_00965.TextGrid,✅ OK,53,None
+audio_00966.TextGrid,✅ OK,45,None
+audio_00967.TextGrid,✅ OK,67,None
+audio_00968.TextGrid,✅ OK,82,None
+audio_00969.TextGrid,✅ OK,92,None
+audio_00970.TextGrid,✅ OK,84,None
+audio_00971.TextGrid,⚠️ Short durations,70,1 phonemes < 10ms
+audio_00972.TextGrid,✅ OK,79,None
+audio_00973.TextGrid,✅ OK,46,None
+audio_00974.TextGrid,✅ OK,65,None
+audio_00975.TextGrid,✅ OK,88,None
+audio_00976.TextGrid,✅ OK,83,None
+audio_00977.TextGrid,✅ OK,67,None
+audio_00978.TextGrid,✅ OK,55,None
+audio_00979.TextGrid,✅ OK,84,None
+audio_00980.TextGrid,✅ OK,108,None
+audio_00981.TextGrid,✅ OK,114,None
+audio_00982.TextGrid,⚠️ Short durations,89,1 phonemes < 10ms
+audio_00983.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_00984.TextGrid,✅ OK,86,None
+audio_00985.TextGrid,✅ OK,93,None
+audio_00986.TextGrid,⚠️ Short durations,57,2 phonemes < 10ms
+audio_00987.TextGrid,✅ OK,40,None
+audio_00988.TextGrid,✅ OK,39,None
+audio_00989.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_00990.TextGrid,✅ OK,101,None
+audio_00991.TextGrid,✅ OK,67,None
+audio_00992.TextGrid,✅ OK,38,None
+audio_00993.TextGrid,✅ OK,148,None
+audio_00994.TextGrid,✅ OK,49,None
+audio_00995.TextGrid,✅ OK,71,None
+audio_00996.TextGrid,✅ OK,81,None
+audio_00997.TextGrid,✅ OK,60,None
+audio_00998.TextGrid,✅ OK,85,None
+audio_00999.TextGrid,✅ OK,93,None
+audio_01000.TextGrid,✅ OK,101,None
+audio_01001.TextGrid,✅ OK,56,None
+audio_01002.TextGrid,✅ OK,59,None
+audio_01003.TextGrid,✅ OK,66,None
+audio_01004.TextGrid,✅ OK,70,None
+audio_01005.TextGrid,✅ OK,49,None
+audio_01006.TextGrid,✅ OK,109,None
+audio_01007.TextGrid,✅ OK,75,None
+audio_01008.TextGrid,✅ OK,30,None
+audio_01009.TextGrid,✅ OK,80,None
+audio_01010.TextGrid,✅ OK,117,None
+audio_01011.TextGrid,✅ OK,112,None
+audio_01012.TextGrid,✅ OK,98,None
+audio_01013.TextGrid,✅ OK,62,None
+audio_01014.TextGrid,✅ OK,52,None
+audio_01015.TextGrid,✅ OK,68,None
+audio_01016.TextGrid,✅ OK,91,None
+audio_01017.TextGrid,✅ OK,62,None
+audio_01018.TextGrid,✅ OK,78,None
+audio_01019.TextGrid,✅ OK,63,None
+audio_01020.TextGrid,✅ OK,68,None
+audio_01021.TextGrid,✅ OK,56,None
+audio_01022.TextGrid,✅ OK,71,None
+audio_01023.TextGrid,✅ OK,63,None
+audio_01024.TextGrid,✅ OK,77,None
+audio_01025.TextGrid,✅ OK,78,None
+audio_01026.TextGrid,✅ OK,59,None
+audio_01027.TextGrid,✅ OK,84,None
+audio_01028.TextGrid,⚠️ Short durations,99,1 phonemes < 10ms
+audio_01029.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_01030.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_01031.TextGrid,✅ OK,51,None
+audio_01032.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_01033.TextGrid,✅ OK,54,None
+audio_01034.TextGrid,✅ OK,71,None
+audio_01035.TextGrid,✅ OK,75,None
+audio_01036.TextGrid,✅ OK,55,None
+audio_01037.TextGrid,✅ OK,44,None
+audio_01038.TextGrid,✅ OK,76,None
+audio_01039.TextGrid,⚠️ Short durations,106,1 phonemes < 10ms
+audio_01040.TextGrid,✅ OK,53,None
+audio_01041.TextGrid,✅ OK,57,None
+audio_01042.TextGrid,✅ OK,83,None
+audio_01043.TextGrid,✅ OK,79,None
+audio_01044.TextGrid,✅ OK,91,None
+audio_01045.TextGrid,✅ OK,65,None
+audio_01046.TextGrid,✅ OK,54,None
+audio_01047.TextGrid,✅ OK,69,None
+audio_01048.TextGrid,✅ OK,49,None
+audio_01049.TextGrid,⚠️ Short durations,99,1 phonemes < 10ms
+audio_01050.TextGrid,✅ OK,80,None
+audio_01051.TextGrid,✅ OK,104,None
+audio_01052.TextGrid,⚠️ Short durations,82,1 phonemes < 10ms
+audio_01053.TextGrid,✅ OK,70,None
+audio_01054.TextGrid,✅ OK,60,None
+audio_01055.TextGrid,✅ OK,44,None
+audio_01056.TextGrid,⚠️ Short durations,85,3 phonemes < 10ms
+audio_01057.TextGrid,✅ OK,115,None
+audio_01058.TextGrid,✅ OK,90,None
+audio_01059.TextGrid,✅ OK,60,None
+audio_01060.TextGrid,✅ OK,96,None
+audio_01061.TextGrid,✅ OK,80,None
+audio_01062.TextGrid,✅ OK,88,None
+audio_01063.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_01064.TextGrid,✅ OK,101,None
+audio_01065.TextGrid,✅ OK,52,None
+audio_01066.TextGrid,✅ OK,75,None
+audio_01067.TextGrid,✅ OK,66,None
+audio_01068.TextGrid,✅ OK,64,None
+audio_01069.TextGrid,✅ OK,81,None
+audio_01070.TextGrid,⚠️ Short durations,94,1 phonemes < 10ms
+audio_01071.TextGrid,✅ OK,78,None
+audio_01072.TextGrid,✅ OK,93,None
+audio_01073.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_01074.TextGrid,✅ OK,70,None
+audio_01075.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_01076.TextGrid,✅ OK,58,None
+audio_01077.TextGrid,⚠️ Short durations,89,1 phonemes < 10ms
+audio_01078.TextGrid,✅ OK,54,None
+audio_01079.TextGrid,✅ OK,60,None
+audio_01080.TextGrid,✅ OK,68,None
+audio_01081.TextGrid,✅ OK,84,None
+audio_01082.TextGrid,✅ OK,44,None
+audio_01083.TextGrid,✅ OK,84,None
+audio_01084.TextGrid,✅ OK,63,None
+audio_01085.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_01086.TextGrid,⚠️ Short durations,92,1 phonemes < 10ms
+audio_01087.TextGrid,✅ OK,68,None
+audio_01088.TextGrid,✅ OK,81,None
+audio_01089.TextGrid,✅ OK,104,None
+audio_01090.TextGrid,✅ OK,83,None
+audio_01091.TextGrid,✅ OK,74,None
+audio_01092.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_01093.TextGrid,✅ OK,60,None
+audio_01094.TextGrid,✅ OK,52,None
+audio_01095.TextGrid,✅ OK,54,None
+audio_01096.TextGrid,✅ OK,65,None
+audio_01097.TextGrid,✅ OK,109,None
+audio_01098.TextGrid,✅ OK,59,None
+audio_01099.TextGrid,✅ OK,40,None
+audio_01100.TextGrid,✅ OK,100,None
+audio_01101.TextGrid,✅ OK,64,None
+audio_01102.TextGrid,✅ OK,125,None
+audio_01103.TextGrid,✅ OK,71,None
+audio_01104.TextGrid,✅ OK,50,None
+audio_01105.TextGrid,✅ OK,125,None
+audio_01106.TextGrid,✅ OK,109,None
+audio_01107.TextGrid,⚠️ Short durations,92,1 phonemes < 10ms
+audio_01108.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_01109.TextGrid,⚠️ Short durations,82,1 phonemes < 10ms
+audio_01110.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_01111.TextGrid,✅ OK,106,None
+audio_01112.TextGrid,⚠️ Short durations,119,1 phonemes < 10ms
+audio_01113.TextGrid,✅ OK,62,None
+audio_01114.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_01115.TextGrid,✅ OK,113,None
+audio_01116.TextGrid,✅ OK,105,None
+audio_01117.TextGrid,✅ OK,54,None
+audio_01118.TextGrid,✅ OK,75,None
+audio_01119.TextGrid,✅ OK,52,None
+audio_01120.TextGrid,✅ OK,45,None
+audio_01121.TextGrid,✅ OK,61,None
+audio_01122.TextGrid,✅ OK,70,None
+audio_01123.TextGrid,✅ OK,53,None
+audio_01124.TextGrid,✅ OK,98,None
+audio_01125.TextGrid,✅ OK,79,None
+audio_01126.TextGrid,✅ OK,119,None
+audio_01127.TextGrid,✅ OK,75,None
+audio_01128.TextGrid,✅ OK,82,None
+audio_01129.TextGrid,✅ OK,97,None
+audio_01130.TextGrid,⚠️ Short durations,102,1 phonemes < 10ms
+audio_01131.TextGrid,✅ OK,70,None
+audio_01132.TextGrid,✅ OK,98,None
+audio_01133.TextGrid,✅ OK,100,None
+audio_01134.TextGrid,⚠️ Short durations,99,1 phonemes < 10ms
+audio_01135.TextGrid,✅ OK,87,None
+audio_01136.TextGrid,✅ OK,113,None
+audio_01137.TextGrid,✅ OK,113,None
+audio_01138.TextGrid,✅ OK,69,None
+audio_01139.TextGrid,✅ OK,67,None
+audio_01140.TextGrid,✅ OK,105,None
+audio_01141.TextGrid,⚠️ Short durations,95,1 phonemes < 10ms
+audio_01142.TextGrid,✅ OK,134,None
+audio_01143.TextGrid,✅ OK,66,None
+audio_01144.TextGrid,✅ OK,58,None
+audio_01145.TextGrid,✅ OK,88,None
+audio_01146.TextGrid,✅ OK,87,None
+audio_01147.TextGrid,⚠️ Short durations,78,1 phonemes < 10ms
+audio_01148.TextGrid,✅ OK,57,None
+audio_01149.TextGrid,✅ OK,60,None
+audio_01150.TextGrid,✅ OK,69,None
+audio_01151.TextGrid,✅ OK,101,None
+audio_01152.TextGrid,✅ OK,61,None
+audio_01153.TextGrid,✅ OK,72,None
+audio_01154.TextGrid,✅ OK,53,None
+audio_01155.TextGrid,✅ OK,88,None
+audio_01156.TextGrid,✅ OK,112,None
+audio_01157.TextGrid,✅ OK,93,None
+audio_01158.TextGrid,✅ OK,63,None
+audio_01159.TextGrid,✅ OK,54,None
+audio_01160.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_01161.TextGrid,✅ OK,115,None
+audio_01162.TextGrid,✅ OK,46,None
+audio_01163.TextGrid,✅ OK,47,None
+audio_01164.TextGrid,✅ OK,56,None
+audio_01165.TextGrid,✅ OK,79,None
+audio_01166.TextGrid,✅ OK,87,None
+audio_01167.TextGrid,✅ OK,51,None
+audio_01168.TextGrid,✅ OK,59,None
+audio_01169.TextGrid,✅ OK,91,None
+audio_01170.TextGrid,✅ OK,57,None
+audio_01171.TextGrid,✅ OK,51,None
+audio_01172.TextGrid,✅ OK,72,None
+audio_01173.TextGrid,✅ OK,91,None
+audio_01174.TextGrid,✅ OK,64,None
+audio_01175.TextGrid,✅ OK,82,None
+audio_01176.TextGrid,✅ OK,105,None
+audio_01177.TextGrid,✅ OK,68,None
+audio_01178.TextGrid,✅ OK,84,None
+audio_01179.TextGrid,✅ OK,66,None
+audio_01180.TextGrid,✅ OK,92,None
+audio_01181.TextGrid,✅ OK,56,None
+audio_01182.TextGrid,✅ OK,69,None
+audio_01183.TextGrid,✅ OK,119,None
+audio_01184.TextGrid,✅ OK,97,None
+audio_01185.TextGrid,✅ OK,89,None
+audio_01186.TextGrid,✅ OK,48,None
+audio_01187.TextGrid,✅ OK,57,None
+audio_01188.TextGrid,⚠️ Short durations,62,1 phonemes < 10ms
+audio_01189.TextGrid,⚠️ Short durations,103,1 phonemes < 10ms
+audio_01190.TextGrid,✅ OK,107,None
+audio_01191.TextGrid,✅ OK,86,None
+audio_01192.TextGrid,✅ OK,93,None
+audio_01193.TextGrid,✅ OK,53,None
+audio_01194.TextGrid,✅ OK,68,None
+audio_01195.TextGrid,✅ OK,38,None
+audio_01196.TextGrid,⚠️ Short durations,116,1 phonemes < 10ms
+audio_01197.TextGrid,✅ OK,85,None
+audio_01198.TextGrid,✅ OK,82,None
+audio_01199.TextGrid,✅ OK,73,None
+audio_01200.TextGrid,✅ OK,102,None
+audio_01201.TextGrid,✅ OK,56,None
+audio_01202.TextGrid,⚠️ Short durations,118,1 phonemes < 10ms
+audio_01203.TextGrid,✅ OK,89,None
+audio_01204.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_01205.TextGrid,✅ OK,150,None
+audio_01206.TextGrid,✅ OK,122,None
+audio_01207.TextGrid,✅ OK,63,None
+audio_01208.TextGrid,✅ OK,68,None
+audio_01209.TextGrid,✅ OK,47,None
+audio_01210.TextGrid,✅ OK,69,None
+audio_01211.TextGrid,✅ OK,139,None
+audio_01212.TextGrid,✅ OK,64,None
+audio_01213.TextGrid,✅ OK,66,None
+audio_01214.TextGrid,✅ OK,72,None
+audio_01215.TextGrid,✅ OK,85,None
+audio_01216.TextGrid,✅ OK,70,None
+audio_01217.TextGrid,✅ OK,121,None
+audio_01218.TextGrid,✅ OK,69,None
+audio_01219.TextGrid,✅ OK,80,None
+audio_01220.TextGrid,✅ OK,43,None
+audio_01221.TextGrid,✅ OK,76,None
+audio_01222.TextGrid,✅ OK,58,None
+audio_01223.TextGrid,✅ OK,56,None
+audio_01224.TextGrid,✅ OK,55,None
+audio_01225.TextGrid,✅ OK,87,None
+audio_01226.TextGrid,✅ OK,108,None
+audio_01227.TextGrid,✅ OK,77,None
+audio_01228.TextGrid,✅ OK,58,None
+audio_01229.TextGrid,✅ OK,43,None
+audio_01230.TextGrid,✅ OK,80,None
+audio_01231.TextGrid,✅ OK,69,None
+audio_01232.TextGrid,✅ OK,92,None
+audio_01233.TextGrid,✅ OK,60,None
+audio_01234.TextGrid,✅ OK,63,None
+audio_01235.TextGrid,✅ OK,75,None
+audio_01236.TextGrid,✅ OK,89,None
+audio_01237.TextGrid,✅ OK,79,None
+audio_01238.TextGrid,✅ OK,80,None
+audio_01239.TextGrid,✅ OK,97,None
+audio_01240.TextGrid,✅ OK,100,None
+audio_01241.TextGrid,⚠️ Short durations,137,2 phonemes < 10ms
+audio_01242.TextGrid,✅ OK,93,None
+audio_01243.TextGrid,✅ OK,57,None
+audio_01244.TextGrid,✅ OK,44,None
+audio_01245.TextGrid,✅ OK,109,None
+audio_01246.TextGrid,⚠️ Short durations,123,1 phonemes < 10ms
+audio_01247.TextGrid,✅ OK,104,None
+audio_01248.TextGrid,✅ OK,108,None
+audio_01249.TextGrid,✅ OK,96,None
+audio_01250.TextGrid,✅ OK,90,None
+audio_01251.TextGrid,✅ OK,84,None
+audio_01252.TextGrid,✅ OK,89,None
+audio_01253.TextGrid,✅ OK,72,None
+audio_01254.TextGrid,✅ OK,72,None
+audio_01255.TextGrid,⚠️ Short durations,72,1 phonemes < 10ms
+audio_01256.TextGrid,✅ OK,107,None
+audio_01257.TextGrid,✅ OK,89,None
+audio_01258.TextGrid,✅ OK,88,None
+audio_01259.TextGrid,✅ OK,176,None
+audio_01260.TextGrid,✅ OK,57,None
+audio_01261.TextGrid,✅ OK,72,None
+audio_01262.TextGrid,✅ OK,89,None
+audio_01263.TextGrid,✅ OK,136,None
+audio_01264.TextGrid,✅ OK,67,None
+audio_01265.TextGrid,✅ OK,108,None
+audio_01266.TextGrid,✅ OK,48,None
+audio_01267.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_01268.TextGrid,✅ OK,69,None
+audio_01269.TextGrid,✅ OK,110,None
+audio_01270.TextGrid,✅ OK,106,None
+audio_01271.TextGrid,✅ OK,54,None
+audio_01272.TextGrid,✅ OK,139,None
+audio_01273.TextGrid,✅ OK,78,None
+audio_01274.TextGrid,✅ OK,53,None
+audio_01275.TextGrid,✅ OK,45,None
+audio_01276.TextGrid,✅ OK,80,None
+audio_01277.TextGrid,✅ OK,48,None
+audio_01278.TextGrid,✅ OK,71,None
+audio_01279.TextGrid,✅ OK,69,None
+audio_01280.TextGrid,✅ OK,55,None
+audio_01281.TextGrid,✅ OK,100,None
+audio_01282.TextGrid,✅ OK,92,None
+audio_01283.TextGrid,✅ OK,78,None
+audio_01284.TextGrid,✅ OK,79,None
+audio_01285.TextGrid,⚠️ Short durations,74,1 phonemes < 10ms
+audio_01286.TextGrid,✅ OK,92,None
+audio_01287.TextGrid,✅ OK,100,None
+audio_01288.TextGrid,✅ OK,75,None
+audio_01289.TextGrid,✅ OK,57,None
+audio_01290.TextGrid,✅ OK,72,None
+audio_01291.TextGrid,✅ OK,61,None
+audio_01292.TextGrid,✅ OK,34,None
+audio_01293.TextGrid,✅ OK,73,None
+audio_01294.TextGrid,✅ OK,62,None
+audio_01295.TextGrid,✅ OK,46,None
+audio_01296.TextGrid,✅ OK,47,None
+audio_01297.TextGrid,✅ OK,57,None
+audio_01298.TextGrid,✅ OK,60,None
+audio_01299.TextGrid,✅ OK,50,None
+audio_01300.TextGrid,✅ OK,64,None
+audio_01301.TextGrid,✅ OK,78,None
+audio_01302.TextGrid,✅ OK,53,None
+audio_01303.TextGrid,✅ OK,99,None
+audio_01304.TextGrid,✅ OK,58,None
+audio_01305.TextGrid,✅ OK,57,None
+audio_01306.TextGrid,✅ OK,43,None
+audio_01307.TextGrid,✅ OK,52,None
+audio_01308.TextGrid,✅ OK,61,None
+audio_01309.TextGrid,⚠️ Short durations,65,1 phonemes < 10ms
+audio_01310.TextGrid,✅ OK,81,None
+audio_01311.TextGrid,✅ OK,80,None
+audio_01312.TextGrid,✅ OK,71,None
+audio_01313.TextGrid,✅ OK,56,None
+audio_01314.TextGrid,✅ OK,69,None
+audio_01315.TextGrid,✅ OK,159,None
+audio_01316.TextGrid,✅ OK,64,None
+audio_01317.TextGrid,✅ OK,65,None
+audio_01318.TextGrid,✅ OK,92,None
+audio_01319.TextGrid,✅ OK,53,None
+audio_01320.TextGrid,✅ OK,47,None
+audio_01321.TextGrid,✅ OK,100,None
+audio_01322.TextGrid,✅ OK,53,None
+audio_01323.TextGrid,✅ OK,63,None
+audio_01324.TextGrid,✅ OK,61,None
+audio_01325.TextGrid,✅ OK,86,None
+audio_01326.TextGrid,✅ OK,58,None
+audio_01327.TextGrid,⚠️ Short durations,115,1 phonemes < 10ms
+audio_01328.TextGrid,✅ OK,66,None
+audio_01329.TextGrid,✅ OK,78,None
+audio_01330.TextGrid,✅ OK,96,None
+audio_01331.TextGrid,✅ OK,108,None
+audio_01332.TextGrid,✅ OK,110,None
+audio_01333.TextGrid,✅ OK,68,None
+audio_01334.TextGrid,✅ OK,38,None
+audio_01335.TextGrid,✅ OK,85,None
+audio_01336.TextGrid,✅ OK,67,None
+audio_01337.TextGrid,✅ OK,58,None
+audio_01338.TextGrid,✅ OK,49,None
+audio_01339.TextGrid,✅ OK,44,None
+audio_01340.TextGrid,✅ OK,57,None
+audio_01341.TextGrid,✅ OK,86,None
+audio_01342.TextGrid,✅ OK,108,None
+audio_01343.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_01344.TextGrid,✅ OK,59,None
+audio_01345.TextGrid,✅ OK,47,None
+audio_01346.TextGrid,✅ OK,87,None
+audio_01347.TextGrid,✅ OK,56,None
+audio_01348.TextGrid,✅ OK,94,None
+audio_01349.TextGrid,✅ OK,60,None
+audio_01350.TextGrid,✅ OK,52,None
+audio_01351.TextGrid,✅ OK,60,None
+audio_01352.TextGrid,✅ OK,103,None
+audio_01353.TextGrid,✅ OK,67,None
+audio_01354.TextGrid,✅ OK,78,None
+audio_01355.TextGrid,✅ OK,60,None
+audio_01356.TextGrid,⚠️ Short durations,87,1 phonemes < 10ms
+audio_01357.TextGrid,✅ OK,65,None
+audio_01358.TextGrid,✅ OK,63,None
+audio_01359.TextGrid,✅ OK,88,None
+audio_01360.TextGrid,✅ OK,44,None
+audio_01361.TextGrid,⚠️ Short durations,113,1 phonemes < 10ms
+audio_01362.TextGrid,✅ OK,89,None
+audio_01363.TextGrid,✅ OK,71,None
+audio_01364.TextGrid,✅ OK,54,None
+audio_01365.TextGrid,✅ OK,56,None
+audio_01366.TextGrid,⚠️ Short durations,72,1 phonemes < 10ms
+audio_01367.TextGrid,✅ OK,49,None
+audio_01368.TextGrid,✅ OK,68,None
+audio_01369.TextGrid,✅ OK,30,None
+audio_01370.TextGrid,✅ OK,64,None
+audio_01371.TextGrid,⚠️ Short durations,84,1 phonemes < 10ms
+audio_01372.TextGrid,✅ OK,57,None
+audio_01373.TextGrid,✅ OK,48,None
+audio_01374.TextGrid,✅ OK,100,None
+audio_01375.TextGrid,✅ OK,65,None
+audio_01376.TextGrid,✅ OK,45,None
+audio_01377.TextGrid,✅ OK,86,None
+audio_01378.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_01379.TextGrid,✅ OK,87,None
+audio_01380.TextGrid,⚠️ Short durations,67,1 phonemes < 10ms
+audio_01381.TextGrid,✅ OK,55,None
+audio_01382.TextGrid,⚠️ Short durations,57,1 phonemes < 10ms
+audio_01383.TextGrid,✅ OK,74,None
+audio_01384.TextGrid,✅ OK,51,None
+audio_01385.TextGrid,✅ OK,54,None
+audio_01386.TextGrid,✅ OK,83,None
+audio_01387.TextGrid,✅ OK,46,None
+audio_01388.TextGrid,✅ OK,102,None
+audio_01389.TextGrid,✅ OK,101,None
+audio_01390.TextGrid,✅ OK,58,None
+audio_01391.TextGrid,✅ OK,71,None
+audio_01392.TextGrid,✅ OK,60,None
+audio_01393.TextGrid,✅ OK,65,None
+audio_01394.TextGrid,✅ OK,114,None
+audio_01395.TextGrid,✅ OK,117,None
+audio_01396.TextGrid,✅ OK,71,None
+audio_01397.TextGrid,✅ OK,48,None
+audio_01398.TextGrid,✅ OK,66,None
+audio_01399.TextGrid,✅ OK,74,None
+audio_01400.TextGrid,✅ OK,51,None
+audio_01401.TextGrid,✅ OK,86,None
+audio_01402.TextGrid,✅ OK,71,None
+audio_01403.TextGrid,✅ OK,50,None
+audio_01404.TextGrid,✅ OK,81,None
+audio_01405.TextGrid,✅ OK,64,None
+audio_01406.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_01407.TextGrid,✅ OK,87,None
+audio_01408.TextGrid,✅ OK,55,None
+audio_01409.TextGrid,✅ OK,101,None
+audio_01410.TextGrid,⚠️ Short durations,68,1 phonemes < 10ms
+audio_01411.TextGrid,✅ OK,89,None
+audio_01412.TextGrid,✅ OK,63,None
+audio_01413.TextGrid,✅ OK,83,None
+audio_01414.TextGrid,✅ OK,70,None
+audio_01415.TextGrid,✅ OK,70,None
+audio_01416.TextGrid,⚠️ Short durations,103,1 phonemes < 10ms
+audio_01417.TextGrid,✅ OK,74,None
+audio_01418.TextGrid,✅ OK,68,None
+audio_01419.TextGrid,✅ OK,47,None
+audio_01420.TextGrid,✅ OK,75,None
+audio_01421.TextGrid,✅ OK,59,None
+audio_01422.TextGrid,✅ OK,66,None
+audio_01423.TextGrid,✅ OK,90,None
+audio_01424.TextGrid,✅ OK,56,None
+audio_01425.TextGrid,✅ OK,59,None
+audio_01426.TextGrid,✅ OK,79,None
+audio_01427.TextGrid,✅ OK,88,None
+audio_01428.TextGrid,✅ OK,129,None
+audio_01429.TextGrid,✅ OK,82,None
+audio_01430.TextGrid,✅ OK,54,None
+audio_01431.TextGrid,✅ OK,86,None
+audio_01432.TextGrid,✅ OK,58,None
+audio_01433.TextGrid,✅ OK,65,None
+audio_01434.TextGrid,✅ OK,61,None
+audio_01435.TextGrid,✅ OK,66,None
+audio_01436.TextGrid,✅ OK,113,None
+audio_01437.TextGrid,✅ OK,44,None
+audio_01438.TextGrid,✅ OK,98,None
+audio_01439.TextGrid,⚠️ Short durations,88,1 phonemes < 10ms
+audio_01440.TextGrid,✅ OK,74,None
+audio_01441.TextGrid,✅ OK,96,None
+audio_01442.TextGrid,✅ OK,88,None
+audio_01443.TextGrid,✅ OK,47,None
+audio_01444.TextGrid,✅ OK,83,None
+audio_01445.TextGrid,✅ OK,87,None
+audio_01446.TextGrid,✅ OK,48,None
+audio_01447.TextGrid,✅ OK,47,None
+audio_01448.TextGrid,✅ OK,96,None
+audio_01449.TextGrid,✅ OK,47,None
+audio_01450.TextGrid,✅ OK,58,None
+audio_01451.TextGrid,✅ OK,85,None
+audio_01452.TextGrid,✅ OK,45,None
+audio_01453.TextGrid,✅ OK,111,None
+audio_01454.TextGrid,✅ OK,44,None
+audio_01455.TextGrid,✅ OK,40,None
+audio_01456.TextGrid,✅ OK,98,None
+audio_01457.TextGrid,✅ OK,55,None
+audio_01458.TextGrid,✅ OK,82,None
+audio_01459.TextGrid,✅ OK,102,None
+audio_01460.TextGrid,✅ OK,40,None
+audio_01461.TextGrid,✅ OK,140,None
+audio_01462.TextGrid,✅ OK,62,None
+audio_01463.TextGrid,✅ OK,93,None
+audio_01464.TextGrid,✅ OK,76,None
+audio_01465.TextGrid,✅ OK,99,None
+audio_01466.TextGrid,✅ OK,74,None
+audio_01467.TextGrid,✅ OK,60,None
+audio_01468.TextGrid,✅ OK,49,None
+audio_01469.TextGrid,✅ OK,64,None
+audio_01470.TextGrid,✅ OK,84,None
+audio_01471.TextGrid,✅ OK,82,None
+audio_01472.TextGrid,✅ OK,80,None
+audio_01473.TextGrid,✅ OK,67,None
+audio_01474.TextGrid,⚠️ Short durations,77,1 phonemes < 10ms
+audio_01475.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_01476.TextGrid,✅ OK,78,None
+audio_01477.TextGrid,✅ OK,66,None
+audio_01478.TextGrid,✅ OK,55,None
+audio_01479.TextGrid,✅ OK,40,None
+audio_01480.TextGrid,✅ OK,85,None
+audio_01481.TextGrid,✅ OK,72,None
+audio_01482.TextGrid,✅ OK,65,None
+audio_01483.TextGrid,✅ OK,66,None
+audio_01484.TextGrid,✅ OK,108,None
+audio_01485.TextGrid,✅ OK,72,None
+audio_01486.TextGrid,✅ OK,77,None
+audio_01487.TextGrid,✅ OK,86,None
+audio_01488.TextGrid,✅ OK,39,None
+audio_01489.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_01490.TextGrid,✅ OK,71,None
+audio_01491.TextGrid,✅ OK,74,None
+audio_01492.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_01493.TextGrid,✅ OK,58,None
+audio_01494.TextGrid,✅ OK,85,None
+audio_01495.TextGrid,✅ OK,95,None
+audio_01496.TextGrid,✅ OK,39,None
+audio_01497.TextGrid,✅ OK,44,None
+audio_01498.TextGrid,✅ OK,82,None
+audio_01499.TextGrid,⚠️ Short durations,51,1 phonemes < 10ms
+audio_01500.TextGrid,✅ OK,68,None
+audio_01501.TextGrid,✅ OK,54,None
+audio_01502.TextGrid,✅ OK,78,None
+audio_01503.TextGrid,✅ OK,69,None
+audio_01504.TextGrid,⚠️ Short durations,65,2 phonemes < 10ms
+audio_01505.TextGrid,✅ OK,61,None
+audio_01506.TextGrid,⚠️ Short durations,34,1 phonemes < 10ms
+audio_01507.TextGrid,✅ OK,68,None
+audio_01508.TextGrid,✅ OK,58,None
+audio_01509.TextGrid,✅ OK,38,None
+audio_01510.TextGrid,⚠️ Short durations,139,2 phonemes < 10ms
+audio_01511.TextGrid,✅ OK,81,None
+audio_01512.TextGrid,✅ OK,56,None
+audio_01513.TextGrid,✅ OK,43,None
+audio_01514.TextGrid,✅ OK,79,None
+audio_01515.TextGrid,✅ OK,55,None
+audio_01516.TextGrid,✅ OK,64,None
+audio_01517.TextGrid,✅ OK,80,None
+audio_01518.TextGrid,✅ OK,54,None
+audio_01519.TextGrid,✅ OK,55,None
+audio_01520.TextGrid,✅ OK,90,None
+audio_01521.TextGrid,✅ OK,100,None
+audio_01522.TextGrid,✅ OK,88,None
+audio_01523.TextGrid,✅ OK,56,None
+audio_01524.TextGrid,✅ OK,74,None
+audio_01525.TextGrid,✅ OK,82,None
+audio_01526.TextGrid,✅ OK,68,None
+audio_01527.TextGrid,✅ OK,124,None
+audio_01528.TextGrid,✅ OK,129,None
+audio_01529.TextGrid,✅ OK,62,None
+audio_01530.TextGrid,✅ OK,62,None
+audio_01531.TextGrid,✅ OK,53,None
+audio_01532.TextGrid,✅ OK,87,None
+audio_01533.TextGrid,✅ OK,95,None
+audio_01534.TextGrid,✅ OK,55,None
+audio_01535.TextGrid,✅ OK,48,None
+audio_01536.TextGrid,✅ OK,56,None
+audio_01537.TextGrid,✅ OK,118,None
+audio_01538.TextGrid,✅ OK,62,None
+audio_01539.TextGrid,✅ OK,103,None
+audio_01540.TextGrid,✅ OK,76,None
+audio_01541.TextGrid,✅ OK,66,None
+audio_01542.TextGrid,✅ OK,44,None
+audio_01543.TextGrid,✅ OK,56,None
+audio_01544.TextGrid,✅ OK,64,None
+audio_01545.TextGrid,✅ OK,31,None
+audio_01546.TextGrid,✅ OK,62,None
+audio_01547.TextGrid,✅ OK,105,None
+audio_01548.TextGrid,✅ OK,89,None
+audio_01549.TextGrid,✅ OK,80,None
+audio_01550.TextGrid,✅ OK,81,None
+audio_01551.TextGrid,✅ OK,78,None
+audio_01552.TextGrid,✅ OK,31,None
+audio_01553.TextGrid,⚠️ Short durations,73,1 phonemes < 10ms
+audio_01554.TextGrid,✅ OK,126,None
+audio_01555.TextGrid,✅ OK,95,None
+audio_01556.TextGrid,✅ OK,85,None
+audio_01557.TextGrid,✅ OK,62,None
+audio_01558.TextGrid,✅ OK,77,None
+audio_01559.TextGrid,✅ OK,60,None
+audio_01560.TextGrid,✅ OK,56,None
+audio_01561.TextGrid,✅ OK,57,None
+audio_01562.TextGrid,✅ OK,43,None
+audio_01563.TextGrid,✅ OK,72,None
+audio_01564.TextGrid,✅ OK,73,None
+audio_01565.TextGrid,⚠️ Short durations,85,1 phonemes < 10ms
+audio_01566.TextGrid,✅ OK,40,None
+audio_01567.TextGrid,✅ OK,71,None
+audio_01568.TextGrid,✅ OK,68,None
+audio_01569.TextGrid,✅ OK,58,None
+audio_01570.TextGrid,✅ OK,88,None
+audio_01571.TextGrid,✅ OK,87,None
+audio_01572.TextGrid,✅ OK,82,None
+audio_01573.TextGrid,✅ OK,52,None
+audio_01574.TextGrid,✅ OK,70,None
+audio_01575.TextGrid,✅ OK,91,None
+audio_01576.TextGrid,✅ OK,59,None
+audio_01577.TextGrid,⚠️ Short durations,85,3 phonemes < 10ms
+audio_01578.TextGrid,✅ OK,104,None
+audio_01579.TextGrid,✅ OK,96,None
+audio_01580.TextGrid,✅ OK,72,None
+audio_01581.TextGrid,✅ OK,88,None
+audio_01582.TextGrid,✅ OK,53,None
+audio_01583.TextGrid,✅ OK,80,None
+audio_01584.TextGrid,✅ OK,60,None
+audio_01585.TextGrid,⚠️ Short durations,75,1 phonemes < 10ms
+audio_01586.TextGrid,✅ OK,53,None
+audio_01587.TextGrid,⚠️ Short durations,98,1 phonemes < 10ms
+audio_01588.TextGrid,✅ OK,74,None
+audio_01589.TextGrid,✅ OK,97,None
+audio_01590.TextGrid,✅ OK,62,None
+audio_01591.TextGrid,✅ OK,116,None
+audio_01592.TextGrid,✅ OK,61,None
+audio_01593.TextGrid,✅ OK,73,None
+audio_01594.TextGrid,⚠️ Short durations,36,1 phonemes < 10ms
+audio_01595.TextGrid,✅ OK,82,None
+audio_01596.TextGrid,✅ OK,96,None
+audio_01597.TextGrid,✅ OK,80,None
+audio_01598.TextGrid,✅ OK,58,None
+audio_01599.TextGrid,⚠️ Short durations,91,1 phonemes < 10ms
+audio_01600.TextGrid,✅ OK,41,None
+audio_01601.TextGrid,✅ OK,60,None
+audio_01602.TextGrid,✅ OK,56,None
+audio_01603.TextGrid,✅ OK,98,None
+audio_01604.TextGrid,✅ OK,76,None
+audio_01605.TextGrid,✅ OK,67,None
+audio_01606.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_01607.TextGrid,✅ OK,61,None
+audio_01608.TextGrid,✅ OK,95,None
+audio_01609.TextGrid,✅ OK,40,None
+audio_01610.TextGrid,✅ OK,105,None
+audio_01611.TextGrid,✅ OK,85,None
+audio_01612.TextGrid,✅ OK,83,None
+audio_01613.TextGrid,✅ OK,33,None
+audio_01614.TextGrid,✅ OK,79,None
+audio_01615.TextGrid,✅ OK,55,None
+audio_01616.TextGrid,✅ OK,68,None
+audio_01617.TextGrid,✅ OK,83,None
+audio_01618.TextGrid,✅ OK,99,None
+audio_01619.TextGrid,✅ OK,73,None
+audio_01620.TextGrid,✅ OK,82,None
+audio_01621.TextGrid,✅ OK,70,None
+audio_01622.TextGrid,✅ OK,87,None
+audio_01623.TextGrid,✅ OK,49,None
+audio_01624.TextGrid,✅ OK,101,None
+audio_01625.TextGrid,✅ OK,68,None
+audio_01626.TextGrid,⚠️ Short durations,110,1 phonemes < 10ms
+audio_01627.TextGrid,✅ OK,61,None
+audio_01628.TextGrid,✅ OK,84,None
+audio_01629.TextGrid,✅ OK,32,None
+audio_01630.TextGrid,✅ OK,96,None
+audio_01631.TextGrid,✅ OK,39,None
+audio_01632.TextGrid,✅ OK,56,None
+audio_01633.TextGrid,✅ OK,75,None
+audio_01634.TextGrid,✅ OK,91,None
+audio_01635.TextGrid,✅ OK,106,None
+audio_01636.TextGrid,✅ OK,66,None
+audio_01637.TextGrid,✅ OK,74,None
+audio_01638.TextGrid,✅ OK,91,None
+audio_01639.TextGrid,✅ OK,116,None
+audio_01640.TextGrid,✅ OK,95,None
+audio_01641.TextGrid,✅ OK,80,None
+audio_01642.TextGrid,⚠️ Short durations,71,2 phonemes < 10ms
+audio_01643.TextGrid,✅ OK,76,None
+audio_01644.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_01645.TextGrid,✅ OK,51,None
+audio_01646.TextGrid,✅ OK,104,None
+audio_01647.TextGrid,✅ OK,86,None
+audio_01648.TextGrid,✅ OK,69,None
+audio_01649.TextGrid,✅ OK,69,None
+audio_01650.TextGrid,✅ OK,83,None
+audio_01651.TextGrid,✅ OK,88,None
+audio_01652.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_01653.TextGrid,⚠️ Short durations,62,1 phonemes < 10ms
+audio_01654.TextGrid,✅ OK,50,None
+audio_01655.TextGrid,⚠️ Short durations,54,1 phonemes < 10ms
+audio_01656.TextGrid,✅ OK,127,None
+audio_01657.TextGrid,✅ OK,96,None
+audio_01658.TextGrid,✅ OK,80,None
+audio_01659.TextGrid,✅ OK,65,None
+audio_01660.TextGrid,✅ OK,127,None
+audio_01661.TextGrid,✅ OK,101,None
+audio_01662.TextGrid,⚠️ Short durations,61,1 phonemes < 10ms
+audio_01663.TextGrid,⚠️ Short durations,125,1 phonemes < 10ms
+audio_01664.TextGrid,⚠️ Short durations,93,1 phonemes < 10ms
+audio_01665.TextGrid,✅ OK,40,None
+audio_01666.TextGrid,✅ OK,119,None
+audio_01667.TextGrid,✅ OK,63,None
+audio_01668.TextGrid,✅ OK,81,None
+audio_01669.TextGrid,✅ OK,89,None
+audio_01670.TextGrid,✅ OK,94,None
+audio_01671.TextGrid,✅ OK,64,None
+audio_01672.TextGrid,✅ OK,82,None
+audio_01673.TextGrid,✅ OK,70,None
+audio_01674.TextGrid,✅ OK,86,None
+audio_01675.TextGrid,⚠️ Short durations,63,1 phonemes < 10ms
+audio_01676.TextGrid,✅ OK,113,None
+audio_01677.TextGrid,✅ OK,125,None
+audio_01678.TextGrid,✅ OK,71,None
+audio_01679.TextGrid,✅ OK,59,None
+audio_01680.TextGrid,✅ OK,34,None
+audio_01681.TextGrid,✅ OK,56,None
+audio_01682.TextGrid,✅ OK,65,None
+audio_01683.TextGrid,✅ OK,76,None
+audio_01684.TextGrid,✅ OK,76,None
+audio_01685.TextGrid,⚠️ Short durations,88,1 phonemes < 10ms
+audio_01686.TextGrid,✅ OK,85,None
+audio_01687.TextGrid,✅ OK,86,None
+audio_01688.TextGrid,✅ OK,62,None
+audio_01689.TextGrid,✅ OK,89,None
+audio_01690.TextGrid,✅ OK,72,None
+audio_01691.TextGrid,✅ OK,64,None
+audio_01692.TextGrid,✅ OK,81,None
+audio_01693.TextGrid,✅ OK,67,None
+audio_01694.TextGrid,✅ OK,44,None
+audio_01695.TextGrid,✅ OK,111,None
+audio_01696.TextGrid,⚠️ Short durations,54,1 phonemes < 10ms
+audio_01697.TextGrid,⚠️ Short durations,40,1 phonemes < 10ms
+audio_01698.TextGrid,✅ OK,57,None
+audio_01699.TextGrid,✅ OK,88,None
+audio_01700.TextGrid,✅ OK,35,None
+audio_01701.TextGrid,✅ OK,62,None
+audio_01702.TextGrid,✅ OK,68,None
+audio_01703.TextGrid,⚠️ Short durations,99,1 phonemes < 10ms
+audio_01704.TextGrid,✅ OK,71,None
+audio_01705.TextGrid,✅ OK,53,None
+audio_01706.TextGrid,✅ OK,68,None
+audio_01707.TextGrid,✅ OK,82,None
+audio_01708.TextGrid,✅ OK,73,None
+audio_01709.TextGrid,✅ OK,118,None
+audio_01710.TextGrid,✅ OK,69,None
+audio_01711.TextGrid,✅ OK,67,None
+audio_01712.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_01713.TextGrid,✅ OK,89,None
+audio_01714.TextGrid,✅ OK,97,None
+audio_01715.TextGrid,✅ OK,86,None
+audio_01716.TextGrid,✅ OK,107,None
+audio_01717.TextGrid,✅ OK,66,None
+audio_01718.TextGrid,✅ OK,105,None
+audio_01719.TextGrid,✅ OK,51,None
+audio_01720.TextGrid,✅ OK,78,None
+audio_01721.TextGrid,✅ OK,59,None
+audio_01722.TextGrid,⚠️ Short durations,65,1 phonemes < 10ms
+audio_01723.TextGrid,⚠️ Short durations,112,1 phonemes < 10ms
+audio_01724.TextGrid,✅ OK,98,None
+audio_01725.TextGrid,✅ OK,66,None
+audio_01726.TextGrid,✅ OK,66,None
+audio_01727.TextGrid,⚠️ Short durations,82,2 phonemes < 10ms
+audio_01728.TextGrid,✅ OK,67,None
+audio_01729.TextGrid,✅ OK,89,None
+audio_01730.TextGrid,⚠️ Short durations,70,1 phonemes < 10ms
+audio_01731.TextGrid,✅ OK,93,None
+audio_01732.TextGrid,✅ OK,55,None
+audio_01733.TextGrid,✅ OK,87,None
+audio_01734.TextGrid,✅ OK,116,None
+audio_01735.TextGrid,✅ OK,83,None
+audio_01736.TextGrid,✅ OK,131,None
+audio_01737.TextGrid,✅ OK,86,None
+audio_01738.TextGrid,✅ OK,93,None
+audio_01739.TextGrid,✅ OK,106,None
+audio_01740.TextGrid,✅ OK,73,None
+audio_01741.TextGrid,✅ OK,59,None
+audio_01742.TextGrid,✅ OK,60,None
+audio_01743.TextGrid,⚠️ Short durations,85,1 phonemes < 10ms
+audio_01744.TextGrid,✅ OK,100,None
+audio_01745.TextGrid,✅ OK,94,None
+audio_01746.TextGrid,⚠️ Short durations,100,1 phonemes < 10ms
+audio_01747.TextGrid,✅ OK,59,None
+audio_01748.TextGrid,✅ OK,155,None
+audio_01749.TextGrid,✅ OK,75,None
+audio_01750.TextGrid,✅ OK,32,None
+audio_01751.TextGrid,✅ OK,70,None
+audio_01752.TextGrid,✅ OK,57,None
+audio_01753.TextGrid,✅ OK,58,None
+audio_01754.TextGrid,⚠️ Short durations,107,1 phonemes < 10ms
+audio_01755.TextGrid,✅ OK,67,None
+audio_01756.TextGrid,✅ OK,48,None
+audio_01757.TextGrid,⚠️ Short durations,68,1 phonemes < 10ms
+audio_01758.TextGrid,✅ OK,124,None
+audio_01759.TextGrid,✅ OK,82,None
+audio_01760.TextGrid,✅ OK,48,None
+audio_01761.TextGrid,✅ OK,68,None
+audio_01762.TextGrid,✅ OK,73,None
+audio_01763.TextGrid,✅ OK,114,None
+audio_01764.TextGrid,✅ OK,56,None
+audio_01765.TextGrid,✅ OK,88,None
+audio_01766.TextGrid,✅ OK,55,None
+audio_01767.TextGrid,✅ OK,66,None
+audio_01768.TextGrid,✅ OK,42,None
+audio_01769.TextGrid,✅ OK,59,None
+audio_01770.TextGrid,✅ OK,44,None
+audio_01771.TextGrid,⚠️ Short durations,50,1 phonemes < 10ms
+audio_01772.TextGrid,✅ OK,100,None
+audio_01773.TextGrid,✅ OK,102,None
+audio_01774.TextGrid,✅ OK,60,None
+audio_01775.TextGrid,✅ OK,68,None
+audio_01776.TextGrid,✅ OK,47,None
+audio_01777.TextGrid,✅ OK,106,None
+audio_01778.TextGrid,✅ OK,49,None
+audio_01779.TextGrid,✅ OK,72,None
+audio_01780.TextGrid,✅ OK,78,None
+audio_01781.TextGrid,✅ OK,71,None
+audio_01782.TextGrid,✅ OK,87,None
+audio_01783.TextGrid,✅ OK,52,None
+audio_01784.TextGrid,✅ OK,94,None
+audio_01785.TextGrid,✅ OK,70,None
+audio_01786.TextGrid,✅ OK,123,None
+audio_01787.TextGrid,✅ OK,82,None
+audio_01788.TextGrid,✅ OK,69,None
+audio_01789.TextGrid,⚠️ Short durations,114,1 phonemes < 10ms
+audio_01790.TextGrid,✅ OK,93,None
+audio_01791.TextGrid,✅ OK,61,None
+audio_01792.TextGrid,✅ OK,56,None
+audio_01793.TextGrid,✅ OK,50,None
+audio_01794.TextGrid,⚠️ Short durations,105,1 phonemes < 10ms
+audio_01795.TextGrid,✅ OK,34,None
+audio_01796.TextGrid,✅ OK,43,None
+audio_01797.TextGrid,✅ OK,67,None
+audio_01798.TextGrid,✅ OK,106,None
+audio_01799.TextGrid,✅ OK,83,None
+audio_01800.TextGrid,⚠️ Short durations,143,2 phonemes < 10ms
+audio_01801.TextGrid,✅ OK,81,None
+audio_01802.TextGrid,⚠️ Short durations,60,1 phonemes < 10ms
+audio_01803.TextGrid,⚠️ Short durations,76,1 phonemes < 10ms
+audio_01804.TextGrid,✅ OK,94,None
+audio_01805.TextGrid,✅ OK,95,None
+audio_01806.TextGrid,✅ OK,112,None
+audio_01807.TextGrid,✅ OK,77,None
+audio_01808.TextGrid,✅ OK,92,None
+audio_01809.TextGrid,✅ OK,74,None
+audio_01810.TextGrid,✅ OK,53,None
+audio_01811.TextGrid,✅ OK,91,None
+audio_01812.TextGrid,✅ OK,58,None
+audio_01813.TextGrid,✅ OK,97,None
+audio_01814.TextGrid,✅ OK,56,None
+audio_01815.TextGrid,✅ OK,105,None
+audio_01816.TextGrid,✅ OK,114,None
+audio_01817.TextGrid,✅ OK,65,None
+audio_01818.TextGrid,✅ OK,113,None
+audio_01819.TextGrid,✅ OK,48,None
+audio_01820.TextGrid,⚠️ Short durations,103,1 phonemes < 10ms
+audio_01821.TextGrid,⚠️ Short durations,48,1 phonemes < 10ms
+audio_01822.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_01823.TextGrid,✅ OK,57,None
+audio_01824.TextGrid,✅ OK,65,None
+audio_01825.TextGrid,✅ OK,76,None
+audio_01826.TextGrid,✅ OK,34,None
+audio_01827.TextGrid,✅ OK,108,None
+audio_01828.TextGrid,✅ OK,87,None
+audio_01829.TextGrid,⚠️ Short durations,102,1 phonemes < 10ms
+audio_01830.TextGrid,✅ OK,76,None
+audio_01831.TextGrid,✅ OK,81,None
+audio_01832.TextGrid,✅ OK,109,None
+audio_01833.TextGrid,✅ OK,72,None
+audio_01834.TextGrid,⚠️ Short durations,63,2 phonemes < 10ms
+audio_01835.TextGrid,✅ OK,81,None
+audio_01836.TextGrid,✅ OK,37,None
+audio_01837.TextGrid,✅ OK,58,None
+audio_01838.TextGrid,✅ OK,79,None
+audio_01839.TextGrid,✅ OK,119,None
+audio_01840.TextGrid,✅ OK,58,None
+audio_01841.TextGrid,⚠️ Short durations,91,1 phonemes < 10ms
+audio_01842.TextGrid,✅ OK,38,None
+audio_01843.TextGrid,✅ OK,47,None
+audio_01844.TextGrid,✅ OK,87,None
+audio_01845.TextGrid,✅ OK,48,None
+audio_01846.TextGrid,✅ OK,55,None
+audio_01847.TextGrid,✅ OK,54,None
+audio_01848.TextGrid,✅ OK,69,None
+audio_01849.TextGrid,✅ OK,59,None
+audio_01850.TextGrid,✅ OK,51,None
+audio_01851.TextGrid,⚠️ Short durations,59,1 phonemes < 10ms
+audio_01852.TextGrid,✅ OK,90,None
+audio_01853.TextGrid,✅ OK,82,None
+audio_01854.TextGrid,✅ OK,71,None
+audio_01855.TextGrid,✅ OK,63,None
+audio_01856.TextGrid,✅ OK,72,None
+audio_01857.TextGrid,✅ OK,78,None
+audio_01858.TextGrid,✅ OK,91,None
+audio_01859.TextGrid,✅ OK,76,None
+audio_01860.TextGrid,✅ OK,92,None
+audio_01861.TextGrid,✅ OK,71,None
+audio_01862.TextGrid,✅ OK,93,None
+audio_01863.TextGrid,✅ OK,114,None
+audio_01864.TextGrid,✅ OK,68,None
+audio_01865.TextGrid,✅ OK,65,None
+audio_01866.TextGrid,✅ OK,84,None
+audio_01867.TextGrid,✅ OK,96,None
+audio_01868.TextGrid,✅ OK,68,None
+audio_01869.TextGrid,⚠️ Short durations,75,1 phonemes < 10ms
+audio_01870.TextGrid,✅ OK,75,None
+audio_01871.TextGrid,✅ OK,58,None
+audio_01872.TextGrid,✅ OK,74,None
+audio_01873.TextGrid,✅ OK,45,None
+audio_01874.TextGrid,✅ OK,55,None
+audio_01875.TextGrid,✅ OK,75,None
+audio_01876.TextGrid,✅ OK,47,None
+audio_01877.TextGrid,✅ OK,69,None
+audio_01878.TextGrid,✅ OK,57,None
+audio_01879.TextGrid,⚠️ Short durations,88,1 phonemes < 10ms
+audio_01880.TextGrid,✅ OK,54,None
+audio_01881.TextGrid,✅ OK,50,None
+audio_01882.TextGrid,✅ OK,84,None
+audio_01883.TextGrid,✅ OK,60,None
+audio_01884.TextGrid,✅ OK,71,None
+audio_01885.TextGrid,✅ OK,46,None
+audio_01886.TextGrid,✅ OK,88,None
+audio_01887.TextGrid,✅ OK,56,None
+audio_01888.TextGrid,✅ OK,75,None
+audio_01889.TextGrid,✅ OK,96,None
+audio_01890.TextGrid,✅ OK,87,None
+audio_01891.TextGrid,✅ OK,68,None
+audio_01892.TextGrid,✅ OK,71,None
+audio_01893.TextGrid,✅ OK,80,None
+audio_01894.TextGrid,✅ OK,66,None
+audio_01895.TextGrid,✅ OK,58,None
+audio_01896.TextGrid,✅ OK,59,None
+audio_01897.TextGrid,✅ OK,62,None
+audio_01898.TextGrid,✅ OK,57,None
+audio_01899.TextGrid,✅ OK,109,None
+audio_01900.TextGrid,✅ OK,54,None
+audio_01901.TextGrid,✅ OK,58,None
+audio_01902.TextGrid,✅ OK,59,None
+audio_01903.TextGrid,⚠️ Short durations,80,1 phonemes < 10ms
+audio_01904.TextGrid,✅ OK,74,None
+audio_01905.TextGrid,✅ OK,81,None
+audio_01906.TextGrid,⚠️ Short durations,100,1 phonemes < 10ms
+audio_01907.TextGrid,⚠️ Short durations,65,1 phonemes < 10ms
+audio_01908.TextGrid,✅ OK,64,None
+audio_01909.TextGrid,✅ OK,134,None
+audio_01910.TextGrid,✅ OK,35,None
+audio_01911.TextGrid,⚠️ Short durations,86,1 phonemes < 10ms
+audio_01912.TextGrid,✅ OK,32,None
+audio_01913.TextGrid,✅ OK,79,None
+audio_01914.TextGrid,✅ OK,53,None
+audio_01915.TextGrid,⚠️ Short durations,51,1 phonemes < 10ms
+audio_01916.TextGrid,⚠️ Short durations,61,1 phonemes < 10ms
+audio_01917.TextGrid,⚠️ Short durations,122,1 phonemes < 10ms
+audio_01918.TextGrid,✅ OK,94,None
+audio_01919.TextGrid,✅ OK,80,None
+audio_01920.TextGrid,✅ OK,56,None
+audio_01921.TextGrid,✅ OK,96,None
+audio_01922.TextGrid,✅ OK,66,None
+audio_01923.TextGrid,✅ OK,70,None
+audio_01924.TextGrid,✅ OK,58,None
+audio_01925.TextGrid,✅ OK,58,None
+audio_01926.TextGrid,✅ OK,105,None
+audio_01927.TextGrid,⚠️ Short durations,100,1 phonemes < 10ms
+audio_01928.TextGrid,✅ OK,49,None
+audio_01929.TextGrid,✅ OK,70,None
+audio_01930.TextGrid,✅ OK,101,None
+audio_01931.TextGrid,✅ OK,78,None
+audio_01932.TextGrid,✅ OK,58,None
+audio_01933.TextGrid,✅ OK,73,None
+audio_01934.TextGrid,✅ OK,74,None
+audio_01935.TextGrid,✅ OK,84,None
+audio_01936.TextGrid,✅ OK,64,None
+audio_01937.TextGrid,✅ OK,80,None
+audio_01938.TextGrid,✅ OK,69,None
+audio_01939.TextGrid,✅ OK,56,None
+audio_01940.TextGrid,✅ OK,94,None
+audio_01941.TextGrid,✅ OK,72,None
+audio_01942.TextGrid,✅ OK,58,None
+audio_01943.TextGrid,✅ OK,56,None
+audio_01944.TextGrid,✅ OK,63,None
+audio_01945.TextGrid,⚠️ Short durations,81,1 phonemes < 10ms
+audio_01946.TextGrid,✅ OK,54,None
+audio_01947.TextGrid,✅ OK,79,None
+audio_01948.TextGrid,✅ OK,62,None
+audio_01949.TextGrid,✅ OK,52,None
+audio_01950.TextGrid,✅ OK,76,None
+audio_01951.TextGrid,✅ OK,54,None
+audio_01952.TextGrid,✅ OK,84,None
+audio_01953.TextGrid,✅ OK,47,None
+audio_01954.TextGrid,✅ OK,47,None
+audio_01955.TextGrid,✅ OK,106,None
+audio_01956.TextGrid,✅ OK,64,None
+audio_01957.TextGrid,⚠️ Short durations,79,1 phonemes < 10ms
+audio_01958.TextGrid,✅ OK,59,None
+audio_01959.TextGrid,✅ OK,70,None
+audio_01960.TextGrid,✅ OK,50,None
+audio_01961.TextGrid,✅ OK,54,None
+audio_01962.TextGrid,✅ OK,77,None
+audio_01963.TextGrid,✅ OK,103,None
+audio_01964.TextGrid,✅ OK,64,None
+audio_01965.TextGrid,✅ OK,47,None
+audio_01966.TextGrid,✅ OK,90,None
+audio_01967.TextGrid,✅ OK,49,None
+audio_01968.TextGrid,✅ OK,106,None
+audio_01969.TextGrid,✅ OK,92,None
+audio_01970.TextGrid,✅ OK,56,None
+audio_01971.TextGrid,⚠️ Short durations,48,1 phonemes < 10ms
+audio_01972.TextGrid,✅ OK,73,None
+audio_01973.TextGrid,✅ OK,71,None
+audio_01974.TextGrid,✅ OK,94,None
+audio_01975.TextGrid,⚠️ Short durations,78,2 phonemes < 10ms
+audio_01976.TextGrid,✅ OK,55,None
+audio_01977.TextGrid,⚠️ Short durations,78,1 phonemes < 10ms
+audio_01978.TextGrid,✅ OK,95,None
+audio_01979.TextGrid,✅ OK,82,None
+audio_01980.TextGrid,✅ OK,21,None
+audio_01981.TextGrid,✅ OK,111,None
+audio_01982.TextGrid,✅ OK,59,None
+audio_01983.TextGrid,✅ OK,40,None
+audio_01984.TextGrid,✅ OK,74,None
+audio_01985.TextGrid,✅ OK,58,None
+audio_01986.TextGrid,✅ OK,105,None

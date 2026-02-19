@@ -1,0 +1,259 @@
+mode.yaml 
+transformer:
+  encoder_layer: 3
+  encoder_head: 2
+  encoder_hidden: 224
+  decoder_layer: 4
+  decoder_head: 2
+  decoder_hidden: 224
+  conv_filter_size: 896
+  conv_kernel_size: [9, 1]
+  encoder_dropout: 0.2
+  decoder_dropout: 0.2
+
+variance_predictor:
+  filter_size: 224
+  kernel_size: 3
+  dropout: 0.5
+
+variance_embedding:
+  pitch_quantization: 'linear'
+  energy_quantization: 'linear'
+  n_bins: 256
+  use_pitch: true
+  use_energy: true
+  pitch_feature_level: 'frame_level'
+  energy_feature_level: 'frame_level'
+
+multi_speaker: False
+max_seq_len: 1000
+
+vocoder:
+  model: 'HiFi-GAN'
+  speaker: 'universal'
+  path: 'hifigan/generator_universal.pth.tar'
+
+fine_tuning_adaptations:
+  architecture_adaptation:
+    use_adapter_layers: true
+    adapter_type: 'linear'
+
+    embedding_strategy: 'resize'
+    preserve_position_embeddings: true
+
+  component_adaptation:
+    encoder:
+      transfer_weights: true
+      adaptation_method: 'fine_tune'
+      freeze_initially: true
+
+    decoder:
+      transfer_weights: true
+      adaptation_method: 'progressive'
+      freeze_initially: false
+
+    variance_predictors:
+      pitch_predictor:
+        transfer_weights: false
+        initialize_method: 'xavier'
+        adaptation_priority: 'high'
+
+      energy_predictor:
+        transfer_weights: false
+        initialize_method: 'xavier'
+        adaptation_priority: 'high'
+
+      duration_predictor:
+        transfer_weights: true
+        adaptation_method: 'fine_tune'
+        adaptation_priority: 'medium'
+
+regularization:
+  dropout:
+    attention_dropout: 0.1
+    hidden_dropout: 0.2
+
+  weight_decay_components:
+    embeddings: 1e-5
+    attention: 1e-6
+    feedforward: 1e-6
+
+  batch_norm:
+    momentum: 0.9
+    eps: 1e-5
+    track_running_stats: true
+
+compatibility:
+  vocab_adaptation:
+    english_vocab_size: 148
+    indonesian_vocab_size: null
+    adaptation_method: 'embedding_projection'
+
+  sequence_adaptation:
+    max_english_seq: 1000
+    max_indonesian_seq: 1000
+    padding_strategy: 'right'
+
+  numerical_stability:
+    gradient_clip_value: 1.0
+    loss_scaling: 1.0
+    eps: 1e-8
+
+
+train.yaml 
+path:
+  ckpt_path: './output/ckpt/indotts_ptr'
+  log_path: './output/log/indotts_ptr'
+  result_path: './output/result/indotts_ptr'
+
+optimizer:
+  batch_size: 16
+  betas: [0.9, 0.98]
+  eps: 1e-9
+  weight_decay: 1e-6
+  grad_clip_thresh: 1.0
+  grad_acc_step: 1
+  warm_up_step: 2000
+
+  anneal_steps: [75000, 80000, 85000]
+  anneal_rate: 0.5
+
+step:
+  total_step: 100000
+  log_step: 1000
+  synth_step: 1000
+  val_step: 1000
+  save_step: 10000
+
+restore_step: 50000
+pretrained_model_path: './output/ckpt/indotts_ptr/50000.ptr.tar'
+
+fine_tuning:
+  enabled: true
+  initial_lr: 5e-5
+
+  freeze_schedule:
+    - start_step: 50000
+      end_step: 60000
+      frozen_modules: ['encoder.layers.0', 'encoder.layers.1']
+      learning_rate: 3e-5
+
+    - start_step: 60000
+      end_step: 75000
+      frozen_modules: ['encoder.layers.0']
+      learning_rate: 5e-5
+
+    - start_step: 75000
+      end_step: 100000
+      frozen_modules: []
+      learning_rate: 3e-5
+
+model_loading:
+  strict_loading: false
+  ignore_size_mismatch: true
+  transfer_components: ['encoder', 'decoder']
+
+early_stopping:
+  patience: 10000
+  min_delta: 0.001
+  monitor: 'val_loss'
+  restore_best: true
+
+  log_transfer_learning: true
+  log_layer_gradients: true
+  compare_with_baseline: true
+
+  validation_frequency: 1000
+  synthesis_frequency: 1000
+preprocessing.yaml
+
+dataset: 'IndoTTS'
+
+path:
+  corpus_path: 'C:\\Users\\kirin\\Desktop\\Project TTS\\Dataset\\IndoTTS-2'
+  lexicon_path: ''
+  raw_path: 'C:\\Users\\kirin\\Desktop\\Project TTS\\Dataset\\IndoTTS-2'
+  preprocessed_path: './preprocessed_data/IndoTTS'
+  pretrained_path: './output/ckpt/indotts'
+
+preprocessing:
+  val_size: 10
+  text:
+    text_cleaners: ['indonesian_cleaners']
+    language: 'indonesian'
+    pitch_normalization: true
+    energy_normalization: true
+
+  audio:
+    sampling_rate: 22050
+    max_wav_value: 32768.0
+
+  stft:
+    filter_length: 1024
+    hop_length: 256
+    win_length: 1024
+
+  mel:
+    n_mel_channels: 80
+    mel_fmin: 0.0
+    mel_fmax: 8000.0
+
+  pitch:
+    feature: 'frame_level'
+    sampling_rate: 22050
+    hop_length: 256
+    f0_min: 71.0
+    f0_max: 800.0
+    harm_thresh: 0.25
+    normalization: true
+
+  energy:
+    feature: 'frame_level'
+    sampling_rate: 22050
+    hop_length: 256
+    n_mel_channels: 80
+    normalization: true
+
+  grapheme:
+    case_sensitive: false
+    preserve_punctuation: true
+    preserve_numbers: true
+    preserve_foreign_chars: true
+    space_token: ' '
+    silence_token: '_'
+
+  fine_tuning:
+  enabled: true
+  pretrained_model: 'LJSpeech'
+  restore_step: 900000
+  freeze_encoder_layers: 2
+  progressive_unfreezing: true
+
+
+fungsi preprocess di synthesize.py
+def preprocess_indonesian(text, preprocess_config):
+    text = text.rstrip(punctuation)
+    
+    g2p = G2p()
+    phonemes = g2p(text)
+    
+    print(f"G2P output type: {type(phonemes)}")
+    print(f"G2P output: {phonemes}")
+    
+    if phonemes and isinstance(phonemes[0], list):
+        phonemes = [phone for sublist in phonemes for phone in sublist]
+        print(f"Flattened phonemes: {phonemes}")
+    
+    phones_str = "{" + "}{".join(phonemes) + "}"
+    phones_str = re.sub(r"\{\s+\}", "{sp}", phones_str)  
+    phones_str = phones_str.replace("}{", " ")
+
+    print("Raw Text Sequence: {}".format(text))
+    print("Phoneme Sequence: {}".format(phones_str))
+    sequence = np.array(
+        text_to_sequence(
+            phones_str, preprocess_config["preprocessing"]["text"]["text_cleaners"]
+        )
+    )
+
+    return np.array(sequence)
